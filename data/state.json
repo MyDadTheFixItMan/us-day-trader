@@ -111,22 +111,43 @@
  ],
  "day": {
   "date": "2026-11-30",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9482.42,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "TRGP",
+    "rvol": 3.8,
+    "or_high": 291.5357971191406,
+    "or_low": 283.7099914550781,
+    "or_open": 284.8550109863281,
+    "or_close": 291.2250061035156,
+    "atr": 9.3386,
+    "gap_pct": 1.53,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.58,
+  "last_ts": "2026-11-30T09:40:00-05:00",
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: TRGP (3.8x)"
+  ],
+  "tracks": {
+   "TRGP": {
+    "pv": 65464685.58711751,
+    "v": 226678.0,
+    "low": 283.7099914550781,
+    "vwap": 288.80034933746333
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-11-30T09:40:06.232513-05:00",
+ "status": "Watching 1 stocks in play for breakouts",
+ "last_run": "2026-11-30T09:45:06.267230-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
