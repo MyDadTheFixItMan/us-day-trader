@@ -119,22 +119,111 @@
  ],
  "day": {
   "date": "2026-12-01",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9465.06,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "XYZ",
+    "rvol": 16.32,
+    "or_high": 79.91999816894531,
+    "or_low": 77.30000305175781,
+    "or_open": 77.9800033569336,
+    "or_close": 79.76000213623047,
+    "atr": 3.6628,
+    "gap_pct": 1.22,
+    "news": null
+   },
+   {
+    "sym": "DXCM",
+    "rvol": 4.95,
+    "or_high": 85.33999633789062,
+    "or_low": 82.93000030517578,
+    "or_open": 82.93000030517578,
+    "or_close": 85.29000091552734,
+    "atr": 2.7093,
+    "gap_pct": 0.51,
+    "news": null
+   },
+   {
+    "sym": "VTRS",
+    "rvol": 4.78,
+    "or_high": 20.440000534057617,
+    "or_low": 20.229999542236328,
+    "or_open": 20.299999237060547,
+    "or_close": 20.309999465942383,
+    "atr": 0.5136,
+    "gap_pct": 0.3,
+    "news": null
+   },
+   {
+    "sym": "BE",
+    "rvol": 3.97,
+    "or_high": 227.67999267578125,
+    "or_low": 209.0,
+    "or_open": 221.12179565429688,
+    "or_close": 227.0,
+    "atr": 21.0546,
+    "gap_pct": 14.92,
+    "news": null
+   },
+   {
+    "sym": "SGI",
+    "rvol": 3.8,
+    "or_high": 64.13999938964844,
+    "or_low": 62.65999984741211,
+    "or_open": 62.84000015258789,
+    "or_close": 63.435001373291016,
+    "atr": 2.7793,
+    "gap_pct": -0.7,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.5,
+  "last_ts": "2026-12-01T09:40:00-05:00",
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: XYZ (16.32x), DXCM (4.95x), VTRS (4.78x), BE (3.97x), SGI (3.8x)"
+  ],
+  "tracks": {
+   "BE": {
+    "pv": 2490379123.822403,
+    "v": 11420039.0,
+    "low": 209.0,
+    "vwap": 218.07098240403585
+   },
+   "XYZ": {
+    "pv": 407501160.9366862,
+    "v": 5196543.0,
+    "low": 77.30000305175781,
+    "vwap": 78.41774058959702
+   },
+   "DXCM": {
+    "pv": 52753696.34814707,
+    "v": 629161.0,
+    "low": 82.93000030517578,
+    "vwap": 83.84768977757216
+   },
+   "SGI": {
+    "pv": 24727980.11533737,
+    "v": 390428.0,
+    "low": 62.65999984741211,
+    "vwap": 63.335570490173275
+   },
+   "VTRS": {
+    "pv": 30570888.751035057,
+    "v": 1506753.0,
+    "low": 20.229999542236328,
+    "vwap": 20.289250295858086
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-12-01T09:40:05.548938-05:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-01T09:45:05.966804-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
