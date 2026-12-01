@@ -1,29 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 7507.71,
+ "cash": 9417.39,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "XYZ",
-   "qty": 24,
-   "entry": 79.97,
-   "entry_time": "2026-12-01T09:45:00-05:00",
-   "stop": 78.13,
-   "initial_stop": 78.13,
-   "risk_ps": 1.84,
-   "high": 81.45999908447266,
-   "last": 79.79000091552734,
-   "fees": 0.0,
-   "rvol": 16.32,
-   "atr": 3.6628,
-   "stop_note": "initial",
-   "gap_pct": 1.22,
-   "stop_pct": 2.3,
-   "market_pct": 0.5,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -136,11 +115,19 @@
    "pnl": -17.36,
    "trades": 1,
    "market_change_pct": 0.58
+  },
+  {
+   "date": "2026-12-01",
+   "start_equity": 9465.06,
+   "end_equity": 9417.39,
+   "pnl": -47.67,
+   "trades": 2,
+   "market_change_pct": 0.5
   }
  ],
  "day": {
   "date": "2026-12-01",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9465.06,
   "universe_size": 501,
   "watchlist": [
@@ -205,54 +192,59 @@
    "XYZ",
    "DXCM"
   ],
-  "realized": -38.07,
-  "losses_in_row": 1,
+  "realized": -47.67,
+  "losses_in_row": 2,
   "no_new_entries": false,
   "market_change_pct": 0.5,
-  "last_ts": "2026-12-01T15:45:00-05:00",
+  "last_ts": "2026-12-01T15:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: XYZ (16.32x), DXCM (4.95x), VTRS (4.78x), BE (3.97x), SGI (3.8x)",
    "09:45 BUY 24 XYZ @ $79.970, stop $78.130 (breakout above $79.920)",
    "09:45 BUY 27 DXCM @ $85.420, stop $84.060 (breakout above $85.340)",
    "09:45 Skipped BE: not enough cash or risk room for a sensible size.",
-   "10:10 SELL 27 DXCM @ $84.010 (Stop loss) net $-38.07"
+   "10:10 SELL 27 DXCM @ $84.010 (Stop loss) net $-38.07",
+   "15:50 SELL 24 XYZ @ $79.570 (End of day exit) net $-9.60",
+   "15:50 Day closed. Equity $9,417.39 (-47.67).",
+   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "BE": {
-    "pv": 8397925498.415959,
-    "v": 37555013.0,
+    "pv": 8525706718.249292,
+    "v": 38113416.0,
     "low": 209.0,
-    "vwap": 223.61663137797234
+    "vwap": 223.69306173577547
    },
    "XYZ": {
-    "pv": 1119592717.917175,
-    "v": 14057984.0,
+    "pv": 1130703136.898544,
+    "v": 14197457.0,
     "low": 77.30000305175781,
-    "vwap": 79.64105791535792
+    "vwap": 79.64124398464767
    },
    "DXCM": {
-    "pv": 208926619.5513764,
-    "v": 2466829.0,
+    "pv": 220356463.84519202,
+    "v": 2601782.0,
     "low": 82.93000030517578,
-    "vwap": 84.69440709160482
+    "vwap": 84.69443782960757
    },
    "SGI": {
-    "pv": 97028251.5934219,
-    "v": 1548370.0,
+    "pv": 103599832.04664609,
+    "v": 1653013.0,
     "low": 61.61000061035156,
-    "vwap": 62.664771077598964
+    "vwap": 62.67333169590686
    },
    "VTRS": {
-    "pv": 142138947.9470221,
-    "v": 7123894.0,
-    "low": 19.545000076293945,
-    "vwap": 19.952423203801477
+    "pv": 147727487.8401343,
+    "v": 7410334.0,
+    "low": 19.46500015258789,
+    "vwap": 19.935334607068224
    }
-  }
+  },
+  "end_equity": 9417.39,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-01T15:50:05.726891-05:00",
+ "status": "Day finished. Equity $9,417.39",
+ "last_run": "2026-12-01T15:55:06.250975-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
@@ -428,6 +420,24 @@
     "notes": [
      "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
     ]
+   },
+   {
+    "trade_id": 23,
+    "date": "2026-12-01",
+    "sym": "DXCM",
+    "net": -38.07,
+    "notes": [
+     "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
+    ]
+   },
+   {
+    "trade_id": 24,
+    "date": "2026-12-01",
+    "sym": "XYZ",
+    "net": -9.6,
+    "notes": [
+     "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
+    ]
    }
   ],
   "changes": [
@@ -472,10 +482,10 @@
    {
     "feature": "Entry time",
     "label": "before 10:00",
-    "n": 19,
-    "win_rate": 16,
-    "avg_r": -0.58,
-    "net": -385.33
+    "n": 21,
+    "win_rate": 14,
+    "avg_r": -0.59,
+    "net": -433.0
    },
    {
     "feature": "Market at open",
@@ -488,18 +498,18 @@
    {
     "feature": "Market at open",
     "label": "market up",
-    "n": 16,
-    "win_rate": 12,
+    "n": 18,
+    "win_rate": 11,
     "avg_r": -0.61,
-    "net": -347.35
+    "net": -395.02
    },
    {
     "feature": "Opening gap",
     "label": "gap 0\u20132%",
-    "n": 8,
-    "win_rate": 12,
-    "avg_r": -0.69,
-    "net": -209.63
+    "n": 10,
+    "win_rate": 10,
+    "avg_r": -0.68,
+    "net": -257.3
    },
    {
     "feature": "Opening gap",
@@ -528,18 +538,18 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 22,
-    "win_rate": 14,
+    "n": 24,
+    "win_rate": 12,
     "avg_r": -0.61,
-    "net": -534.94
+    "net": -582.61
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 9,
-    "win_rate": 11,
-    "avg_r": -0.78,
-    "net": -240.53
+    "n": 10,
+    "win_rate": 10,
+    "avg_r": -0.8,
+    "net": -278.6
    },
    {
     "feature": "Relative volume",
@@ -552,10 +562,10 @@
    {
     "feature": "Relative volume",
     "label": "over 10\u00d7 volume",
-    "n": 3,
+    "n": 4,
     "win_rate": 0,
-    "avg_r": -0.78,
-    "net": -105.12
+    "avg_r": -0.64,
+    "net": -114.72
    },
    {
     "feature": "Share price",
@@ -568,26 +578,26 @@
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 21,
-    "win_rate": 14,
+    "n": 23,
+    "win_rate": 13,
     "avg_r": -0.59,
-    "net": -489.16
+    "net": -536.83
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 15,
-    "win_rate": 7,
-    "avg_r": -0.61,
-    "net": -318.59
+    "n": 16,
+    "win_rate": 6,
+    "avg_r": -0.64,
+    "net": -356.66
    },
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 7,
-    "win_rate": 29,
-    "avg_r": -0.61,
-    "net": -216.35
+    "n": 8,
+    "win_rate": 25,
+    "avg_r": -0.56,
+    "net": -225.95
    }
   ]
  }

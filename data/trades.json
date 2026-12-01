@@ -527,5 +527,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "Stop loss"
+ },
+ {
+  "id": 24,
+  "date": "2026-12-01",
+  "sym": "XYZ",
+  "qty": 24,
+  "entry_time": "2026-12-01T09:45:00-05:00",
+  "entry_price": 79.97,
+  "exit_time": "2026-12-01T15:50:00-05:00",
+  "exit_price": 79.57,
+  "initial_stop": 78.13,
+  "fees": 0.0,
+  "gross": -9.6,
+  "net": -9.6,
+  "pct": -0.5,
+  "r": -0.22,
+  "rvol": 16.32,
+  "gap_pct": 1.22,
+  "stop_pct": 2.3,
+  "market_pct": 0.5,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "End of day exit"
  }
 ]
