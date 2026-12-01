@@ -1,8 +1,49 @@
 {
  "start_capital": 10000,
- "cash": 9465.06,
+ "cash": 5239.44,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "XYZ",
+   "qty": 24,
+   "entry": 79.97,
+   "entry_time": "2026-12-01T09:45:00-05:00",
+   "stop": 78.13,
+   "initial_stop": 78.13,
+   "risk_ps": 1.84,
+   "high": 80.29000091552734,
+   "last": 80.19999694824219,
+   "fees": 0.0,
+   "rvol": 16.32,
+   "atr": 3.6628,
+   "stop_note": "initial",
+   "gap_pct": 1.22,
+   "stop_pct": 2.3,
+   "market_pct": 0.5,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "DXCM",
+   "qty": 27,
+   "entry": 85.42,
+   "entry_time": "2026-12-01T09:45:00-05:00",
+   "stop": 84.06,
+   "initial_stop": 84.06,
+   "risk_ps": 1.36,
+   "high": 85.37000274658203,
+   "last": 85.23500061035156,
+   "fees": 0.0,
+   "rvol": 4.95,
+   "atr": 2.7093,
+   "stop_note": "initial",
+   "gap_pct": 0.51,
+   "stop_pct": 1.59,
+   "market_pct": 0.5,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-10",
@@ -165,7 +206,8 @@
     "or_close": 227.0,
     "atr": 21.0546,
     "gap_pct": 14.92,
-    "news": null
+    "news": null,
+    "skipped": true
    },
    {
     "sym": "SGI",
@@ -179,51 +221,57 @@
     "news": null
    }
   ],
-  "entered": [],
+  "entered": [
+   "XYZ",
+   "DXCM"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.5,
-  "last_ts": "2026-12-01T09:40:00-05:00",
+  "last_ts": "2026-12-01T09:45:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: XYZ (16.32x), DXCM (4.95x), VTRS (4.78x), BE (3.97x), SGI (3.8x)"
+   "Stocks in play: XYZ (16.32x), DXCM (4.95x), VTRS (4.78x), BE (3.97x), SGI (3.8x)",
+   "09:45 BUY 24 XYZ @ $79.970, stop $78.130 (breakout above $79.920)",
+   "09:45 BUY 27 DXCM @ $85.420, stop $84.060 (breakout above $85.340)",
+   "09:45 Skipped BE: not enough cash or risk room for a sensible size."
   ],
   "tracks": {
    "BE": {
-    "pv": 2490379123.822403,
-    "v": 11420039.0,
+    "pv": 2944549263.013331,
+    "v": 13430709.0,
     "low": 209.0,
-    "vwap": 218.07098240403585
+    "vwap": 219.24004630085656
    },
    "XYZ": {
-    "pv": 407501160.9366862,
-    "v": 5196543.0,
+    "pv": 434157388.6033529,
+    "v": 5531140.0,
     "low": 77.30000305175781,
-    "vwap": 78.41774058959702
+    "vwap": 78.49329226946939
    },
    "DXCM": {
-    "pv": 52753696.34814707,
-    "v": 629161.0,
+    "pv": 56489123.58858998,
+    "v": 673059.0,
     "low": 82.93000030517578,
-    "vwap": 83.84768977757216
+    "vwap": 83.92893281063024
    },
    "SGI": {
-    "pv": 24727980.11533737,
-    "v": 390428.0,
+    "pv": 26254537.289505005,
+    "v": 414613.0,
     "low": 62.65999984741211,
-    "vwap": 63.335570490173275
+    "vwap": 63.322995876890026
    },
    "VTRS": {
-    "pv": 30570888.751035057,
-    "v": 1506753.0,
-    "low": 20.229999542236328,
-    "vwap": 20.289250295858086
+    "pv": 33688047.492993675,
+    "v": 1660966.0,
+    "low": 20.139999389648438,
+    "vwap": 20.28220173862299
    }
   }
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-01T09:45:05.966804-05:00",
+ "last_run": "2026-12-01T09:50:06.070089-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
