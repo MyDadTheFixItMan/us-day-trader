@@ -504,5 +504,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "End of day exit"
+ },
+ {
+  "id": 23,
+  "date": "2026-12-01",
+  "sym": "DXCM",
+  "qty": 27,
+  "entry_time": "2026-12-01T09:45:00-05:00",
+  "entry_price": 85.42,
+  "exit_time": "2026-12-01T10:10:00-05:00",
+  "exit_price": 84.01,
+  "initial_stop": 84.06,
+  "fees": 0.0,
+  "gross": -38.07,
+  "net": -38.07,
+  "pct": -1.65,
+  "r": -1.04,
+  "rvol": 4.95,
+  "gap_pct": 0.51,
+  "stop_pct": 1.59,
+  "market_pct": 0.5,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "Stop loss"
  }
 ]
