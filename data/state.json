@@ -127,22 +127,77 @@
  ],
  "day": {
   "date": "2026-12-02",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9417.39,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "PCG",
+    "rvol": 12.56,
+    "or_high": 14.595000267028809,
+    "or_low": 14.399999618530273,
+    "or_open": 14.4399995803833,
+    "or_close": 14.564000129699707,
+    "atr": 0.3364,
+    "gap_pct": 0.07,
+    "news": null
+   },
+   {
+    "sym": "ABNB",
+    "rvol": 3.9,
+    "or_high": 184.9394989013672,
+    "or_low": 183.0240936279297,
+    "or_open": 184.5050048828125,
+    "or_close": 184.72000122070312,
+    "atr": 6.5537,
+    "gap_pct": -0.02,
+    "news": null
+   },
+   {
+    "sym": "MRSH",
+    "rvol": 3.09,
+    "or_high": 214.0,
+    "or_low": 212.39500427246094,
+    "or_open": 213.0399932861328,
+    "or_close": 213.05999755859375,
+    "atr": 4.5071,
+    "gap_pct": 0.94,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.07,
+  "last_ts": "2026-12-02T09:40:00-05:00",
   "log": [
-   "09:23 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:23 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: PCG (12.56x), ABNB (3.9x), MRSH (3.09x)"
+  ],
+  "tracks": {
+   "ABNB": {
+    "pv": 230311402.08200583,
+    "v": 1252227.0,
+    "low": 183.0240936279297,
+    "vwap": 183.921447215246
+   },
+   "MRSH": {
+    "pv": 66219673.32571411,
+    "v": 310946.0,
+    "low": 212.39500427246094,
+    "vwap": 212.96197193633014
+   },
+   "PCG": {
+    "pv": 170827701.93065643,
+    "v": 11781292.0,
+    "low": 14.399999618530273,
+    "vwap": 14.4999123976094
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-12-02T09:40:06.051185-05:00",
+ "status": "Watching 3 stocks in play for breakouts",
+ "last_run": "2026-12-02T09:45:06.107296-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
