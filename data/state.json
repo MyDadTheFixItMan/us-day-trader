@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 4842.97,
+ "cash": 2701.77,
  "created": "2026-11-10T15:25:56.794810-05:00",
  "positions": [
   {
@@ -12,7 +12,7 @@
    "initial_stop": 14.45,
    "risk_ps": 0.17,
    "high": 14.649999618530273,
-   "last": 14.555000305175781,
+   "last": 14.550000190734863,
    "fees": 0.0,
    "rvol": 12.56,
    "atr": 0.3364,
@@ -31,14 +31,34 @@
    "stop": 183.02,
    "initial_stop": 183.02,
    "risk_ps": 2.03,
-   "high": 185.0,
-   "last": 184.9499969482422,
+   "high": 185.2050018310547,
+   "last": 185.0399932861328,
    "fees": 0.0,
    "rvol": 3.9,
    "atr": 6.5537,
    "stop_note": "initial",
    "gap_pct": -0.02,
    "stop_pct": 1.1,
+   "market_pct": -0.07,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "MRSH",
+   "qty": 10,
+   "entry": 214.12,
+   "entry_time": "2026-12-02T10:10:00-05:00",
+   "stop": 211.97,
+   "initial_stop": 211.97,
+   "risk_ps": 2.15,
+   "high": 214.11000061035156,
+   "last": 213.59500122070312,
+   "fees": 0.0,
+   "rvol": 3.09,
+   "atr": 4.5071,
+   "stop_note": "initial",
+   "gap_pct": 0.94,
+   "stop_pct": 1.0,
    "market_pct": -0.07,
    "news_cat": null,
    "news_headline": null
@@ -208,42 +228,44 @@
   ],
   "entered": [
    "PCG",
-   "ABNB"
+   "ABNB",
+   "MRSH"
   ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -0.07,
-  "last_ts": "2026-12-02T10:05:00-05:00",
+  "last_ts": "2026-12-02T10:10:00-05:00",
   "log": [
    "09:23 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: PCG (12.56x), ABNB (3.9x), MRSH (3.09x)",
    "09:45 BUY 161 PCG @ $14.620, stop $14.450 (breakout above $14.595)",
-   "09:45 BUY 12 ABNB @ $185.050, stop $183.020 (breakout above $184.939)"
+   "09:45 BUY 12 ABNB @ $185.050, stop $183.020 (breakout above $184.939)",
+   "10:10 BUY 10 MRSH @ $214.120, stop $211.970 (breakout above $214.000)"
   ],
   "tracks": {
    "ABNB": {
-    "pv": 259914050.8550364,
-    "v": 1412673.0,
+    "pv": 267209518.2717692,
+    "v": 1452114.0,
     "low": 183.0240936279297,
-    "vwap": 183.98741312040113
+    "vwap": 184.01414645941654
    },
    "MRSH": {
-    "pv": 74991114.8269399,
-    "v": 352105.0,
+    "pv": 82435784.07234192,
+    "v": 386945.0,
     "low": 212.1300048828125,
-    "vwap": 212.97940905962682
+    "vwap": 213.04263932171736
    },
    "PCG": {
-    "pv": 197677733.6239573,
-    "v": 13622174.0,
+    "pv": 199343742.58750182,
+    "v": 13736637.0,
     "low": 14.399999618530273,
-    "vwap": 14.51146737840504
+    "vwap": 14.511830121703138
    }
   }
  },
  "status": "Watching 3 stocks in play for breakouts",
- "last_run": "2026-12-02T10:10:06.228373-05:00",
+ "last_run": "2026-12-02T10:15:06.073070-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
