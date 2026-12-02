@@ -126,125 +126,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-01",
-  "phase": "closed",
-  "start_equity": 9465.06,
+  "date": "2026-12-02",
+  "phase": "waiting_open",
+  "start_equity": 9417.39,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "XYZ",
-    "rvol": 16.32,
-    "or_high": 79.91999816894531,
-    "or_low": 77.30000305175781,
-    "or_open": 77.9800033569336,
-    "or_close": 79.76000213623047,
-    "atr": 3.6628,
-    "gap_pct": 1.22,
-    "news": null
-   },
-   {
-    "sym": "DXCM",
-    "rvol": 4.95,
-    "or_high": 85.33999633789062,
-    "or_low": 82.93000030517578,
-    "or_open": 82.93000030517578,
-    "or_close": 85.29000091552734,
-    "atr": 2.7093,
-    "gap_pct": 0.51,
-    "news": null
-   },
-   {
-    "sym": "VTRS",
-    "rvol": 4.78,
-    "or_high": 20.440000534057617,
-    "or_low": 20.229999542236328,
-    "or_open": 20.299999237060547,
-    "or_close": 20.309999465942383,
-    "atr": 0.5136,
-    "gap_pct": 0.3,
-    "news": null
-   },
-   {
-    "sym": "BE",
-    "rvol": 3.97,
-    "or_high": 227.67999267578125,
-    "or_low": 209.0,
-    "or_open": 221.12179565429688,
-    "or_close": 227.0,
-    "atr": 21.0546,
-    "gap_pct": 14.92,
-    "news": null,
-    "skipped": true
-   },
-   {
-    "sym": "SGI",
-    "rvol": 3.8,
-    "or_high": 64.13999938964844,
-    "or_low": 62.65999984741211,
-    "or_open": 62.84000015258789,
-    "or_close": 63.435001373291016,
-    "atr": 2.7793,
-    "gap_pct": -0.7,
-    "news": null
-   }
-  ],
-  "entered": [
-   "XYZ",
-   "DXCM"
-  ],
-  "realized": -47.67,
-  "losses_in_row": 2,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.5,
-  "last_ts": "2026-12-01T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: XYZ (16.32x), DXCM (4.95x), VTRS (4.78x), BE (3.97x), SGI (3.8x)",
-   "09:45 BUY 24 XYZ @ $79.970, stop $78.130 (breakout above $79.920)",
-   "09:45 BUY 27 DXCM @ $85.420, stop $84.060 (breakout above $85.340)",
-   "09:45 Skipped BE: not enough cash or risk room for a sensible size.",
-   "10:10 SELL 27 DXCM @ $84.010 (Stop loss) net $-38.07",
-   "15:50 SELL 24 XYZ @ $79.570 (End of day exit) net $-9.60",
-   "15:50 Day closed. Equity $9,417.39 (-47.67).",
-   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "BE": {
-    "pv": 8525706718.249292,
-    "v": 38113416.0,
-    "low": 209.0,
-    "vwap": 223.69306173577547
-   },
-   "XYZ": {
-    "pv": 1130703136.898544,
-    "v": 14197457.0,
-    "low": 77.30000305175781,
-    "vwap": 79.64124398464767
-   },
-   "DXCM": {
-    "pv": 220356463.84519202,
-    "v": 2601782.0,
-    "low": 82.93000030517578,
-    "vwap": 84.69443782960757
-   },
-   "SGI": {
-    "pv": 103599832.04664609,
-    "v": 1653013.0,
-    "low": 61.61000061035156,
-    "vwap": 62.67333169590686
-   },
-   "VTRS": {
-    "pv": 147727487.8401343,
-    "v": 7410334.0,
-    "low": 19.46500015258789,
-    "vwap": 19.935334607068224
-   }
-  },
-  "end_equity": 9417.39,
-  "reviewed": true
+   "09:23 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,417.39",
- "last_run": "2026-12-01T15:55:06.250975-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-02T09:23:49.680689-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
