@@ -1,69 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 2701.77,
+ "cash": 9422.64,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "PCG",
-   "qty": 161,
-   "entry": 14.62,
-   "entry_time": "2026-12-02T09:45:00-05:00",
-   "stop": 14.45,
-   "initial_stop": 14.45,
-   "risk_ps": 0.17,
-   "high": 14.739999771118164,
-   "last": 14.6850004196167,
-   "fees": 0.0,
-   "rvol": 12.56,
-   "atr": 0.3364,
-   "stop_note": "initial",
-   "gap_pct": 0.07,
-   "stop_pct": 1.16,
-   "market_pct": -0.07,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "ABNB",
-   "qty": 12,
-   "entry": 185.05,
-   "entry_time": "2026-12-02T09:45:00-05:00",
-   "stop": 183.02,
-   "initial_stop": 183.02,
-   "risk_ps": 2.03,
-   "high": 185.44000244140625,
-   "last": 185.0500030517578,
-   "fees": 0.0,
-   "rvol": 3.9,
-   "atr": 6.5537,
-   "stop_note": "initial",
-   "gap_pct": -0.02,
-   "stop_pct": 1.1,
-   "market_pct": -0.07,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "MRSH",
-   "qty": 10,
-   "entry": 214.12,
-   "entry_time": "2026-12-02T10:10:00-05:00",
-   "stop": 211.97,
-   "initial_stop": 211.97,
-   "risk_ps": 2.15,
-   "high": 214.5850067138672,
-   "last": 214.07000732421875,
-   "fees": 0.0,
-   "rvol": 3.09,
-   "atr": 4.5071,
-   "stop_note": "initial",
-   "gap_pct": 0.94,
-   "stop_pct": 1.0,
-   "market_pct": -0.07,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -184,88 +123,34 @@
    "pnl": -47.67,
    "trades": 2,
    "market_change_pct": 0.5
+  },
+  {
+   "date": "2026-12-02",
+   "start_equity": 9417.39,
+   "end_equity": 9422.64,
+   "pnl": 5.25,
+   "trades": 3,
+   "market_change_pct": -0.07
   }
  ],
  "day": {
-  "date": "2026-12-02",
-  "phase": "trading",
-  "start_equity": 9417.39,
-  "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "PCG",
-    "rvol": 12.56,
-    "or_high": 14.595000267028809,
-    "or_low": 14.399999618530273,
-    "or_open": 14.4399995803833,
-    "or_close": 14.564000129699707,
-    "atr": 0.3364,
-    "gap_pct": 0.07,
-    "news": null
-   },
-   {
-    "sym": "ABNB",
-    "rvol": 3.9,
-    "or_high": 184.9394989013672,
-    "or_low": 183.0240936279297,
-    "or_open": 184.5050048828125,
-    "or_close": 184.72000122070312,
-    "atr": 6.5537,
-    "gap_pct": -0.02,
-    "news": null
-   },
-   {
-    "sym": "MRSH",
-    "rvol": 3.09,
-    "or_high": 214.0,
-    "or_low": 212.39500427246094,
-    "or_open": 213.0399932861328,
-    "or_close": 213.05999755859375,
-    "atr": 4.5071,
-    "gap_pct": 0.94,
-    "news": null
-   }
-  ],
-  "entered": [
-   "PCG",
-   "ABNB",
-   "MRSH"
-  ],
+  "date": "2026-12-03",
+  "phase": "waiting_open",
+  "start_equity": 9422.64,
+  "universe_size": 500,
+  "watchlist": [],
+  "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.07,
-  "last_ts": "2026-12-02T15:00:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:23 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: PCG (12.56x), ABNB (3.9x), MRSH (3.09x)",
-   "09:45 BUY 161 PCG @ $14.620, stop $14.450 (breakout above $14.595)",
-   "09:45 BUY 12 ABNB @ $185.050, stop $183.020 (breakout above $184.939)",
-   "10:10 BUY 10 MRSH @ $214.120, stop $211.970 (breakout above $214.000)"
-  ],
-  "tracks": {
-   "ABNB": {
-    "pv": 598212176.533961,
-    "v": 3246006.0,
-    "low": 183.0240936279297,
-    "vwap": 184.29176549087126
-   },
-   "MRSH": {
-    "pv": 237502018.9868469,
-    "v": 1111600.0,
-    "low": 212.1300048828125,
-    "vwap": 213.657807652795
-   },
-   "PCG": {
-    "pv": 451126208.6755969,
-    "v": 30931192.0,
-    "low": 14.399999618530273,
-    "vwap": 14.584831023505233
-   }
-  }
+   "10:48 Scanned 1502 US shares; 499 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-02T15:05:06.086127-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-03T10:48:34.833454-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
