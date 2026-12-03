@@ -1,69 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 2799.87,
+ "cash": 9390.14,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "WMB",
-   "qty": 31,
-   "entry": 74.67,
-   "entry_time": "2026-12-03T10:00:00-05:00",
-   "stop": 73.71,
-   "initial_stop": 73.71,
-   "risk_ps": 0.96,
-   "high": 74.8499984741211,
-   "last": 73.92500305175781,
-   "fees": 0.0,
-   "rvol": 6.64,
-   "atr": 1.9129,
-   "stop_note": "initial",
-   "gap_pct": 2.71,
-   "stop_pct": 1.29,
-   "market_pct": -0.15,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "BIIB",
-   "qty": 7,
-   "entry": 296.14,
-   "entry_time": "2026-12-03T10:05:00-05:00",
-   "stop": 292.27,
-   "initial_stop": 292.27,
-   "risk_ps": 3.87,
-   "high": 307.9800109863281,
-   "last": 307.57501220703125,
-   "fees": 0.0,
-   "rvol": 19.69,
-   "atr": 7.7314,
-   "stop_note": "initial",
-   "gap_pct": 5.52,
-   "stop_pct": 1.31,
-   "market_pct": -0.15,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "FTNT",
-   "qty": 13,
-   "entry": 166.1,
-   "entry_time": "2026-12-03T10:35:00-05:00",
-   "stop": 162.8,
-   "initial_stop": 162.8,
-   "risk_ps": 3.3,
-   "high": 170.30999755859375,
-   "last": 164.41000366210938,
-   "fees": 0.0,
-   "rvol": 4.64,
-   "atr": 6.5907,
-   "stop_note": "initial",
-   "gap_pct": 7.57,
-   "stop_pct": 1.99,
-   "market_pct": -0.15,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -192,11 +131,19 @@
    "pnl": 5.25,
    "trades": 3,
    "market_change_pct": -0.07
+  },
+  {
+   "date": "2026-12-03",
+   "start_equity": 9422.64,
+   "end_equity": 9390.14,
+   "pnl": -32.5,
+   "trades": 5,
+   "market_change_pct": -0.15
   }
  ],
  "day": {
   "date": "2026-12-03",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9422.64,
   "universe_size": 500,
   "watchlist": [
@@ -263,11 +210,11 @@
    "FTNT",
    "FIVE"
   ],
-  "realized": -75.72,
-  "losses_in_row": 2,
+  "realized": -32.5,
+  "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": -0.15,
-  "last_ts": "2026-12-03T15:45:00-05:00",
+  "last_ts": "2026-12-03T15:50:00-05:00",
   "log": [
    "10:48 Scanned 1502 US shares; 499 pass the liquidity and volatility filters.",
    "Stocks in play: BIIB (19.69x), LSCC (16.97x), FIVE (10.46x), WMB (6.64x), FTNT (4.64x)",
@@ -277,43 +224,50 @@
    "10:35 BUY 13 FTNT @ $166.100, stop $162.800 (breakout above $166.000)",
    "10:40 BUY 6 FIVE @ $226.630, stop $221.360 (breakout above $226.500)",
    "11:30 SELL 6 FIVE @ $221.240 (Stop loss) net $-32.34",
-   "13:30 SELL 9 LSCC @ $141.450 (Stop loss) net $-43.38"
+   "13:30 SELL 9 LSCC @ $141.450 (Stop loss) net $-43.38",
+   "15:50 SELL 31 WMB @ $74.020 (End of day exit) net $-20.15",
+   "15:50 SELL 7 BIIB @ $308.090 (End of day exit) net $+83.65",
+   "15:50 SELL 13 FTNT @ $164.540 (End of day exit) net $-20.28",
+   "15:50 Day closed. Equity $9,390.14 (-32.50).",
+   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "FTNT": {
-    "pv": 1278158350.951696,
-    "v": 7698736.0,
+    "pv": 1331897312.5356498,
+    "v": 8025559.0,
     "low": 158.3350067138672,
-    "vwap": 166.02184448871813
+    "vwap": 165.95695234882078
    },
    "WMB": {
-    "pv": 668314961.0071845,
-    "v": 9007271.0,
+    "pv": 690041340.365377,
+    "v": 9300798.0,
     "low": 73.36499786376953,
-    "vwap": 74.19727473584224
+    "vwap": 74.19162746738257
    },
    "LSCC": {
-    "pv": 1445109000.092432,
-    "v": 9905667.0,
+    "pv": 1474315430.4744103,
+    "v": 10109357.0,
     "low": 138.0,
-    "vwap": 145.8870967591008
+    "vwap": 145.836716467171
    },
    "BIIB": {
-    "pv": 1414724328.718801,
-    "v": 4765114.0,
+    "pv": 1459415513.4001975,
+    "v": 4910209.0,
     "low": 271.0,
-    "vwap": 296.89202162189633
+    "vwap": 297.22065056705276
    },
    "FIVE": {
-    "pv": 487755961.6058453,
-    "v": 2198897.0,
+    "pv": 507057497.0393983,
+    "v": 2289063.0,
     "low": 212.0,
-    "vwap": 221.81846698860622
+    "vwap": 221.51312438294548
    }
-  }
+  },
+  "end_equity": 9390.14,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-03T15:50:06.170005-05:00",
+ "status": "Day finished. Equity $9,390.14",
+ "last_run": "2026-12-03T15:55:06.139001-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
@@ -507,6 +461,46 @@
     "notes": [
      "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
     ]
+   },
+   {
+    "trade_id": 28,
+    "date": "2026-12-03",
+    "sym": "FIVE",
+    "net": -32.34,
+    "notes": [
+     "Late entry: breakouts after 10:30am tend to have less follow-through.",
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak."
+    ]
+   },
+   {
+    "trade_id": 29,
+    "date": "2026-12-03",
+    "sym": "LSCC",
+    "net": -43.38,
+    "notes": [
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak.",
+     "Big opening gap: much of the move had already happened before the breakout."
+    ]
+   },
+   {
+    "trade_id": 30,
+    "date": "2026-12-03",
+    "sym": "WMB",
+    "net": -20.15,
+    "notes": [
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak."
+    ]
+   },
+   {
+    "trade_id": 32,
+    "date": "2026-12-03",
+    "sym": "FTNT",
+    "net": -20.28,
+    "notes": [
+     "Late entry: breakouts after 10:30am tend to have less follow-through.",
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak.",
+     "Big opening gap: much of the move had already happened before the breakout."
+    ]
    }
   ],
   "changes": [
@@ -535,34 +529,34 @@
    {
     "feature": "Entry time",
     "label": "10:00\u201310:30",
-    "n": 2,
-    "win_rate": 0,
-    "avg_r": -0.66,
-    "net": -110.06
+    "n": 5,
+    "win_rate": 20,
+    "avg_r": 0.21,
+    "net": -48.16
    },
    {
     "feature": "Entry time",
     "label": "after 10:30",
-    "n": 1,
+    "n": 3,
     "win_rate": 0,
-    "avg_r": -1.04,
-    "net": -39.55
+    "avg_r": -0.84,
+    "net": -92.17
    },
    {
     "feature": "Entry time",
     "label": "before 10:00",
-    "n": 21,
-    "win_rate": 14,
-    "avg_r": -0.59,
-    "net": -433.0
+    "n": 24,
+    "win_rate": 17,
+    "avg_r": -0.55,
+    "net": -469.53
    },
    {
     "feature": "Market at open",
     "label": "market down",
-    "n": 6,
-    "win_rate": 17,
-    "avg_r": -0.61,
-    "net": -187.59
+    "n": 14,
+    "win_rate": 21,
+    "avg_r": -0.26,
+    "net": -214.84
    },
    {
     "feature": "Market at open",
@@ -575,98 +569,98 @@
    {
     "feature": "Opening gap",
     "label": "gap 0\u20132%",
-    "n": 10,
-    "win_rate": 10,
-    "avg_r": -0.68,
-    "net": -257.3
+    "n": 12,
+    "win_rate": 17,
+    "avg_r": -0.55,
+    "net": -250.85
    },
    {
     "feature": "Opening gap",
     "label": "gap 2\u20135%",
-    "n": 5,
-    "win_rate": 20,
-    "avg_r": -0.68,
-    "net": -185.99
+    "n": 7,
+    "win_rate": 14,
+    "avg_r": -0.73,
+    "net": -238.48
    },
    {
     "feature": "Opening gap",
     "label": "gap over 5%",
-    "n": 3,
-    "win_rate": 0,
-    "avg_r": -0.49,
-    "net": -63.68
+    "n": 6,
+    "win_rate": 17,
+    "avg_r": 0.02,
+    "net": -43.69
    },
    {
     "feature": "Opening gap",
     "label": "gapped down",
-    "n": 6,
-    "win_rate": 17,
-    "avg_r": -0.51,
-    "net": -75.64
+    "n": 7,
+    "win_rate": 14,
+    "avg_r": -0.45,
+    "net": -76.84
    },
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 24,
-    "win_rate": 12,
-    "avg_r": -0.61,
-    "net": -582.61
+    "n": 32,
+    "win_rate": 16,
+    "avg_r": -0.46,
+    "net": -609.86
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 10,
-    "win_rate": 10,
-    "avg_r": -0.8,
-    "net": -278.6
+    "n": 13,
+    "win_rate": 8,
+    "avg_r": -0.66,
+    "net": -301.68
    },
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 10,
-    "win_rate": 20,
-    "avg_r": -0.41,
-    "net": -189.29
+    "n": 11,
+    "win_rate": 18,
+    "avg_r": -0.43,
+    "net": -209.44
    },
    {
     "feature": "Relative volume",
     "label": "over 10\u00d7 volume",
-    "n": 4,
-    "win_rate": 0,
-    "avg_r": -0.64,
-    "net": -114.72
+    "n": 8,
+    "win_rate": 25,
+    "avg_r": -0.15,
+    "net": -98.74
    },
    {
     "feature": "Share price",
     "label": "$5\u2013$20",
-    "n": 1,
-    "win_rate": 0,
-    "avg_r": -1.02,
-    "net": -45.78
+    "n": 2,
+    "win_rate": 50,
+    "avg_r": -0.36,
+    "net": -37.73
    },
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 23,
+    "n": 30,
     "win_rate": 13,
-    "avg_r": -0.59,
-    "net": -536.83
+    "avg_r": -0.46,
+    "net": -572.13
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 16,
-    "win_rate": 6,
-    "avg_r": -0.64,
-    "net": -356.66
+    "n": 22,
+    "win_rate": 14,
+    "avg_r": -0.37,
+    "net": -308.19
    },
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 8,
-    "win_rate": 25,
-    "avg_r": -0.56,
-    "net": -225.95
+    "n": 10,
+    "win_rate": 20,
+    "avg_r": -0.65,
+    "net": -301.67
    }
   ]
  }
