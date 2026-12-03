@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 199.38,
+ "cash": 1526.82,
  "created": "2026-11-10T15:25:56.794810-05:00",
  "positions": [
   {
@@ -12,7 +12,7 @@
    "initial_stop": 141.53,
    "risk_ps": 4.74,
    "high": 155.74000549316406,
-   "last": 148.49000549316406,
+   "last": 146.79510498046875,
    "fees": 0.0,
    "rvol": 16.97,
    "atr": 9.4707,
@@ -32,7 +32,7 @@
    "initial_stop": 73.71,
    "risk_ps": 0.96,
    "high": 74.8499984741211,
-   "last": 74.63999938964844,
+   "last": 74.47000122070312,
    "fees": 0.0,
    "rvol": 6.64,
    "atr": 1.9129,
@@ -51,8 +51,8 @@
    "stop": 292.27,
    "initial_stop": 292.27,
    "risk_ps": 3.87,
-   "high": 302.54998779296875,
-   "last": 302.5050048828125,
+   "high": 303.8900146484375,
+   "last": 303.2900085449219,
    "fees": 0.0,
    "rvol": 19.69,
    "atr": 7.7314,
@@ -71,34 +71,14 @@
    "stop": 162.8,
    "initial_stop": 162.8,
    "risk_ps": 3.3,
-   "high": 168.94000244140625,
-   "last": 168.6300048828125,
+   "high": 169.1999969482422,
+   "last": 168.61000061035156,
    "fees": 0.0,
    "rvol": 4.64,
    "atr": 6.5907,
    "stop_note": "initial",
    "gap_pct": 7.57,
    "stop_pct": 1.99,
-   "market_pct": -0.15,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "FIVE",
-   "qty": 6,
-   "entry": 226.63,
-   "entry_time": "2026-12-03T10:40:00-05:00",
-   "stop": 221.36,
-   "initial_stop": 221.36,
-   "risk_ps": 5.27,
-   "high": 226.98989868164062,
-   "last": 223.14999389648438,
-   "fees": 0.0,
-   "rvol": 10.46,
-   "atr": 10.535,
-   "stop_note": "initial",
-   "gap_pct": 4.7,
-   "stop_pct": 2.33,
    "market_pct": -0.15,
    "news_cat": null,
    "news_headline": null
@@ -303,11 +283,11 @@
    "FTNT",
    "FIVE"
   ],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "realized": -32.34,
+  "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": -0.15,
-  "last_ts": "2026-12-03T11:25:00-05:00",
+  "last_ts": "2026-12-03T11:30:00-05:00",
   "log": [
    "10:48 Scanned 1502 US shares; 499 pass the liquidity and volatility filters.",
    "Stocks in play: BIIB (19.69x), LSCC (16.97x), FIVE (10.46x), WMB (6.64x), FTNT (4.64x)",
@@ -315,43 +295,44 @@
    "10:00 BUY 31 WMB @ $74.670, stop $73.710 (breakout above $74.613)",
    "10:05 BUY 7 BIIB @ $296.140, stop $292.270 (breakout above $295.980)",
    "10:35 BUY 13 FTNT @ $166.100, stop $162.800 (breakout above $166.000)",
-   "10:40 BUY 6 FIVE @ $226.630, stop $221.360 (breakout above $226.500)"
+   "10:40 BUY 6 FIVE @ $226.630, stop $221.360 (breakout above $226.500)",
+   "11:30 SELL 6 FIVE @ $221.240 (Stop loss) net $-32.34"
   ],
   "tracks": {
    "FTNT": {
-    "pv": 555499980.0525868,
-    "v": 3379126.0,
+    "pv": 565674464.2357991,
+    "v": 3439399.0,
     "low": 158.3350067138672,
-    "vwap": 164.39161488875726
+    "vwap": 164.46898549304663
    },
    "WMB": {
-    "pv": 340574110.1643321,
-    "v": 4586065.0,
+    "pv": 349137339.7173513,
+    "v": 4700946.0,
     "low": 73.36499786376953,
-    "vwap": 74.2628179418155
+    "vwap": 74.26959163482229
    },
    "LSCC": {
-    "pv": 778119543.9576517,
-    "v": 5254059.0,
+    "pv": 810542501.7862345,
+    "v": 5473893.0,
     "low": 138.0,
-    "vwap": 148.09874498129003
+    "vwap": 148.07423195634888
    },
    "BIIB": {
-    "pv": 737431297.6460367,
-    "v": 2514568.0,
+    "pv": 756928663.2434183,
+    "v": 2578903.0,
     "low": 271.0,
-    "vwap": 293.26361333081337
+    "vwap": 293.50800058917235
    },
    "FIVE": {
-    "pv": 275607268.6250204,
-    "v": 1232480.0,
+    "pv": 277856475.3353221,
+    "v": 1242607.0,
     "low": 212.0,
-    "vwap": 223.62007385517038
+    "vwap": 223.60768556375595
    }
   }
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-03T11:30:06.088448-05:00",
+ "last_run": "2026-12-03T11:35:06.160598-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],

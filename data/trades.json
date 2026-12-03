@@ -619,5 +619,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "End of day exit"
+ },
+ {
+  "id": 28,
+  "date": "2026-12-03",
+  "sym": "FIVE",
+  "qty": 6,
+  "entry_time": "2026-12-03T10:40:00-05:00",
+  "entry_price": 226.63,
+  "exit_time": "2026-12-03T11:30:00-05:00",
+  "exit_price": 221.24,
+  "initial_stop": 221.36,
+  "fees": 0.0,
+  "gross": -32.34,
+  "net": -32.34,
+  "pct": -2.38,
+  "r": -1.02,
+  "rvol": 10.46,
+  "gap_pct": 4.7,
+  "stop_pct": 2.33,
+  "market_pct": -0.15,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "Stop loss"
  }
 ]
