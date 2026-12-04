@@ -142,132 +142,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-03",
-  "phase": "closed",
-  "start_equity": 9422.64,
-  "universe_size": 500,
-  "watchlist": [
-   {
-    "sym": "BIIB",
-    "rvol": 19.69,
-    "or_high": 295.9800109863281,
-    "or_low": 271.0,
-    "or_open": 274.0,
-    "or_close": 290.0,
-    "atr": 7.7314,
-    "gap_pct": 5.52,
-    "news": null
-   },
-   {
-    "sym": "LSCC",
-    "rvol": 16.97,
-    "or_high": 146.17999267578125,
-    "or_low": 138.0,
-    "or_open": 138.3300018310547,
-    "or_close": 142.99000549316406,
-    "atr": 9.4707,
-    "gap_pct": 13.46,
-    "news": null
-   },
-   {
-    "sym": "FIVE",
-    "rvol": 10.46,
-    "or_high": 226.5,
-    "or_low": 212.0,
-    "or_open": 217.0,
-    "or_close": 222.44000244140625,
-    "atr": 10.535,
-    "gap_pct": 4.7,
-    "news": null
-   },
-   {
-    "sym": "WMB",
-    "rvol": 6.64,
-    "or_high": 74.61309814453125,
-    "or_low": 73.36499786376953,
-    "or_open": 74.25,
-    "or_close": 74.36000061035156,
-    "atr": 1.9129,
-    "gap_pct": 2.71,
-    "news": null
-   },
-   {
-    "sym": "FTNT",
-    "rvol": 4.64,
-    "or_high": 166.0,
-    "or_low": 158.3350067138672,
-    "or_open": 159.02499389648438,
-    "or_close": 165.1649932861328,
-    "atr": 6.5907,
-    "gap_pct": 7.57,
-    "news": null
-   }
-  ],
-  "entered": [
-   "LSCC",
-   "WMB",
-   "BIIB",
-   "FTNT",
-   "FIVE"
-  ],
-  "realized": -32.5,
-  "losses_in_row": 1,
+  "date": "2026-12-04",
+  "phase": "waiting_open",
+  "start_equity": 9390.14,
+  "universe_size": 501,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.15,
-  "last_ts": "2026-12-03T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "10:48 Scanned 1502 US shares; 499 pass the liquidity and volatility filters.",
-   "Stocks in play: BIIB (19.69x), LSCC (16.97x), FIVE (10.46x), WMB (6.64x), FTNT (4.64x)",
-   "09:50 BUY 9 LSCC @ $146.270, stop $141.530 (breakout above $146.180)",
-   "10:00 BUY 31 WMB @ $74.670, stop $73.710 (breakout above $74.613)",
-   "10:05 BUY 7 BIIB @ $296.140, stop $292.270 (breakout above $295.980)",
-   "10:35 BUY 13 FTNT @ $166.100, stop $162.800 (breakout above $166.000)",
-   "10:40 BUY 6 FIVE @ $226.630, stop $221.360 (breakout above $226.500)",
-   "11:30 SELL 6 FIVE @ $221.240 (Stop loss) net $-32.34",
-   "13:30 SELL 9 LSCC @ $141.450 (Stop loss) net $-43.38",
-   "15:50 SELL 31 WMB @ $74.020 (End of day exit) net $-20.15",
-   "15:50 SELL 7 BIIB @ $308.090 (End of day exit) net $+83.65",
-   "15:50 SELL 13 FTNT @ $164.540 (End of day exit) net $-20.28",
-   "15:50 Day closed. Equity $9,390.14 (-32.50).",
-   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "FTNT": {
-    "pv": 1331897312.5356498,
-    "v": 8025559.0,
-    "low": 158.3350067138672,
-    "vwap": 165.95695234882078
-   },
-   "WMB": {
-    "pv": 690041340.365377,
-    "v": 9300798.0,
-    "low": 73.36499786376953,
-    "vwap": 74.19162746738257
-   },
-   "LSCC": {
-    "pv": 1474315430.4744103,
-    "v": 10109357.0,
-    "low": 138.0,
-    "vwap": 145.836716467171
-   },
-   "BIIB": {
-    "pv": 1459415513.4001975,
-    "v": 4910209.0,
-    "low": 271.0,
-    "vwap": 297.22065056705276
-   },
-   "FIVE": {
-    "pv": 507057497.0393983,
-    "v": 2289063.0,
-    "low": 212.0,
-    "vwap": 221.51312438294548
-   }
-  },
-  "end_equity": 9390.14,
-  "reviewed": true
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,390.14",
- "last_run": "2026-12-03T15:55:06.139001-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-04T09:00:06.481208-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
