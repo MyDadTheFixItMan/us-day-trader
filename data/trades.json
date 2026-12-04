@@ -734,5 +734,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "End of day exit"
+ },
+ {
+  "id": 33,
+  "date": "2026-12-04",
+  "sym": "DOCU",
+  "qty": 25,
+  "entry_time": "2026-12-04T09:50:00-05:00",
+  "entry_price": 93.39,
+  "exit_time": "2026-12-04T09:55:00-05:00",
+  "exit_price": 91.6,
+  "initial_stop": 91.65,
+  "fees": 0.0,
+  "gross": -44.75,
+  "net": -44.75,
+  "pct": -1.92,
+  "r": -1.03,
+  "rvol": 18.87,
+  "gap_pct": 12.37,
+  "stop_pct": 1.86,
+  "market_pct": -0.73,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "Stop loss"
  }
 ]
