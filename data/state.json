@@ -1,8 +1,69 @@
 {
  "start_capital": 10000,
- "cash": 9390.14,
+ "cash": 3755.94,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "LYB",
+   "qty": 42,
+   "entry": 55.38,
+   "entry_time": "2026-12-04T09:45:00-05:00",
+   "stop": 54.45,
+   "initial_stop": 54.45,
+   "risk_ps": 0.93,
+   "high": 55.42499923706055,
+   "last": 55.400001525878906,
+   "fees": 0.0,
+   "rvol": 6.46,
+   "atr": 1.945,
+   "stop_note": "initial",
+   "gap_pct": 0.05,
+   "stop_pct": 1.68,
+   "market_pct": -0.73,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "VEEV",
+   "qty": 8,
+   "entry": 271.03,
+   "entry_time": "2026-12-04T09:45:00-05:00",
+   "stop": 266.15,
+   "initial_stop": 266.15,
+   "risk_ps": 4.88,
+   "high": 271.2650146484375,
+   "last": 269.4549865722656,
+   "fees": 0.0,
+   "rvol": 5.3,
+   "atr": 9.7407,
+   "stop_note": "initial",
+   "gap_pct": -8.86,
+   "stop_pct": 1.8,
+   "market_pct": -0.73,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "VSXY",
+   "qty": 15,
+   "entry": 76.0,
+   "entry_time": "2026-12-04T09:45:00-05:00",
+   "stop": 72.98,
+   "initial_stop": 72.98,
+   "risk_ps": 3.02,
+   "high": 76.95999908447266,
+   "last": 76.877197265625,
+   "fees": 0.0,
+   "rvol": 4.41,
+   "atr": 7.8406,
+   "stop_note": "initial",
+   "gap_pct": 6.26,
+   "stop_pct": 3.97,
+   "market_pct": -0.73,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-10",
@@ -203,51 +264,58 @@
     "news": null
    }
   ],
-  "entered": [],
+  "entered": [
+   "LYB",
+   "VEEV",
+   "VSXY"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -0.73,
-  "last_ts": "2026-12-04T09:40:00-05:00",
+  "last_ts": "2026-12-04T09:45:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: DOCU (18.87x), LYB (6.46x), AKAM (5.89x), VEEV (5.3x), VSXY (4.41x)"
+   "Stocks in play: DOCU (18.87x), LYB (6.46x), AKAM (5.89x), VEEV (5.3x), VSXY (4.41x)",
+   "09:45 BUY 42 LYB @ $55.380, stop $54.450 (breakout above $55.340)",
+   "09:45 BUY 8 VEEV @ $271.030, stop $266.150 (breakout above $270.880)",
+   "09:45 BUY 15 VSXY @ $76.000, stop $72.980 (breakout above $75.950)"
   ],
   "tracks": {
    "AKAM": {
-    "pv": 185806658.22743732,
-    "v": 1743031.0,
+    "pv": 192561486.622701,
+    "v": 1806239.0,
     "low": 104.1500015258789,
-    "vwap": 106.5997439101412
+    "vwap": 106.60908474609451
    },
    "VEEV": {
-    "pv": 88629883.95979819,
-    "v": 341882.0,
+    "pv": 95519714.99046835,
+    "v": 368105.0,
     "low": 243.77000427246094,
-    "vwap": 259.2411532628164
+    "vwap": 259.49040352744015
    },
    "LYB": {
-    "pv": 70417396.49568048,
-    "v": 1285417.0,
+    "pv": 72536414.61511102,
+    "v": 1323783.0,
     "low": 54.45000076293945,
-    "vwap": 54.78175292195488
+    "vwap": 54.794792360312094
    },
    "DOCU": {
-    "pv": 182065164.67080945,
-    "v": 2011217.0,
+    "pv": 209656589.8356349,
+    "v": 2310914.0,
     "low": 86.20999908447266,
-    "vwap": 90.52487358192052
+    "vwap": 90.72453143459033
    },
    "VSXY": {
-    "pv": 67374342.98955026,
-    "v": 904176.0,
+    "pv": 77311533.66401926,
+    "v": 1034220.0,
     "low": 72.98999786376953,
-    "vwap": 74.51463320144559
+    "vwap": 74.75346992324579
    }
   }
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-04T09:45:06.034752-05:00",
+ "last_run": "2026-12-04T09:50:05.919141-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
