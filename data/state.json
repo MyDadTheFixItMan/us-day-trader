@@ -1,69 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 3711.19,
+ "cash": 9373.32,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "LYB",
-   "qty": 42,
-   "entry": 55.38,
-   "entry_time": "2026-12-04T09:45:00-05:00",
-   "stop": 54.45,
-   "initial_stop": 54.45,
-   "risk_ps": 0.93,
-   "high": 55.679901123046875,
-   "last": 55.125,
-   "fees": 0.0,
-   "rvol": 6.46,
-   "atr": 1.945,
-   "stop_note": "initial",
-   "gap_pct": 0.05,
-   "stop_pct": 1.68,
-   "market_pct": -0.73,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "VEEV",
-   "qty": 8,
-   "entry": 271.03,
-   "entry_time": "2026-12-04T09:45:00-05:00",
-   "stop": 266.15,
-   "initial_stop": 266.15,
-   "risk_ps": 4.88,
-   "high": 274.6799011230469,
-   "last": 270.3299865722656,
-   "fees": 0.0,
-   "rvol": 5.3,
-   "atr": 9.7407,
-   "stop_note": "initial",
-   "gap_pct": -8.86,
-   "stop_pct": 1.8,
-   "market_pct": -0.73,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "VSXY",
-   "qty": 15,
-   "entry": 76.0,
-   "entry_time": "2026-12-04T09:45:00-05:00",
-   "stop": 72.98,
-   "initial_stop": 72.98,
-   "risk_ps": 3.02,
-   "high": 77.40660095214844,
-   "last": 77.2699966430664,
-   "fees": 0.0,
-   "rvol": 4.41,
-   "atr": 7.8406,
-   "stop_note": "initial",
-   "gap_pct": 6.26,
-   "stop_pct": 3.97,
-   "market_pct": -0.73,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -200,11 +139,19 @@
    "pnl": -32.5,
    "trades": 5,
    "market_change_pct": -0.15
+  },
+  {
+   "date": "2026-12-04",
+   "start_equity": 9390.14,
+   "end_equity": 9373.32,
+   "pnl": -16.82,
+   "trades": 4,
+   "market_change_pct": -0.73
   }
  ],
  "day": {
   "date": "2026-12-04",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9390.14,
   "universe_size": 501,
   "watchlist": [
@@ -270,11 +217,11 @@
    "VSXY",
    "DOCU"
   ],
-  "realized": -44.75,
+  "realized": -16.82,
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": -0.73,
-  "last_ts": "2026-12-04T10:30:00-05:00",
+  "last_ts": "2026-12-04T15:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: DOCU (18.87x), LYB (6.46x), AKAM (5.89x), VEEV (5.3x), VSXY (4.41x)",
@@ -282,43 +229,50 @@
    "09:45 BUY 8 VEEV @ $271.030, stop $266.150 (breakout above $270.880)",
    "09:45 BUY 15 VSXY @ $76.000, stop $72.980 (breakout above $75.950)",
    "09:50 BUY 25 DOCU @ $93.390, stop $91.650 (breakout above $93.330)",
-   "09:55 SELL 25 DOCU @ $91.600 (Stop loss) net $-44.75"
+   "09:55 SELL 25 DOCU @ $91.600 (Stop loss) net $-44.75",
+   "15:50 SELL 42 LYB @ $55.510 (End of day exit) net $+5.46",
+   "15:50 SELL 8 VEEV @ $274.420 (End of day exit) net $+27.12",
+   "15:50 SELL 15 VSXY @ $75.690 (End of day exit) net $-4.65",
+   "15:50 Day closed. Equity $9,373.32 (-16.82).",
+   "16:27 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "AKAM": {
-    "pv": 294195042.8715337,
-    "v": 2766758.0,
+    "pv": 878963515.0594634,
+    "v": 8168640.0,
     "low": 104.1500015258789,
-    "vwap": 106.33204742573571
+    "vwap": 107.60218531597222
    },
    "VEEV": {
-    "pv": 173078769.9955851,
-    "v": 653544.0,
+    "pv": 589817088.9931438,
+    "v": 2189838.0,
     "low": 243.77000427246094,
-    "vwap": 264.8310901723298
+    "vwap": 269.3427956739922
    },
    "LYB": {
-    "pv": 95498853.5602773,
-    "v": 1741300.0,
+    "pv": 370835611.3956705,
+    "v": 6742120.0,
     "low": 54.45000076293945,
-    "vwap": 54.84342362618578
+    "vwap": 55.00281979491176
    },
    "DOCU": {
-    "pv": 444721040.78006744,
-    "v": 4920267.0,
+    "pv": 788516785.075101,
+    "v": 8783608.0,
     "low": 86.20999908447266,
-    "vwap": 90.38555037360116
+    "vwap": 89.77139975680848
    },
    "VSXY": {
-    "pv": 123895792.95823668,
-    "v": 1642799.0,
+    "pv": 472244517.4126713,
+    "v": 6220187.0,
     "low": 72.98999786376953,
-    "vwap": 75.41749962000019
+    "vwap": 75.92127333353022
    }
-  }
+  },
+  "end_equity": 9373.32,
+  "reviewed": true
  },
- "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-04T10:35:06.322925-05:00",
+ "status": "Day finished. Equity $9,373.32",
+ "last_run": "2026-12-04T16:27:49.257155-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
@@ -552,6 +506,26 @@
      "The S&P 500 was down at the open: breakouts struggle when the market is weak.",
      "Big opening gap: much of the move had already happened before the breakout."
     ]
+   },
+   {
+    "trade_id": 33,
+    "date": "2026-12-04",
+    "sym": "DOCU",
+    "net": -44.75,
+    "notes": [
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak.",
+     "Big opening gap: much of the move had already happened before the breakout."
+    ]
+   },
+   {
+    "trade_id": 36,
+    "date": "2026-12-04",
+    "sym": "VSXY",
+    "net": -4.65,
+    "notes": [
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak.",
+     "Big opening gap: much of the move had already happened before the breakout."
+    ]
    }
   ],
   "changes": [
@@ -596,18 +570,18 @@
    {
     "feature": "Entry time",
     "label": "before 10:00",
-    "n": 24,
-    "win_rate": 17,
-    "avg_r": -0.55,
-    "net": -469.53
+    "n": 28,
+    "win_rate": 21,
+    "avg_r": -0.48,
+    "net": -486.35
    },
    {
     "feature": "Market at open",
     "label": "market down",
-    "n": 14,
-    "win_rate": 21,
-    "avg_r": -0.26,
-    "net": -214.84
+    "n": 18,
+    "win_rate": 28,
+    "avg_r": -0.22,
+    "net": -231.66
    },
    {
     "feature": "Market at open",
@@ -620,10 +594,10 @@
    {
     "feature": "Opening gap",
     "label": "gap 0\u20132%",
-    "n": 12,
-    "win_rate": 17,
-    "avg_r": -0.55,
-    "net": -250.85
+    "n": 13,
+    "win_rate": 23,
+    "avg_r": -0.49,
+    "net": -245.39
    },
    {
     "feature": "Opening gap",
@@ -636,50 +610,50 @@
    {
     "feature": "Opening gap",
     "label": "gap over 5%",
-    "n": 6,
-    "win_rate": 17,
-    "avg_r": 0.02,
-    "net": -43.69
+    "n": 8,
+    "win_rate": 12,
+    "avg_r": -0.12,
+    "net": -93.09
    },
    {
     "feature": "Opening gap",
     "label": "gapped down",
-    "n": 7,
-    "win_rate": 14,
-    "avg_r": -0.45,
-    "net": -76.84
+    "n": 8,
+    "win_rate": 25,
+    "avg_r": -0.3,
+    "net": -49.72
    },
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 32,
-    "win_rate": 16,
-    "avg_r": -0.46,
-    "net": -609.86
+    "n": 36,
+    "win_rate": 19,
+    "avg_r": -0.41,
+    "net": -626.68
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 13,
-    "win_rate": 8,
-    "avg_r": -0.66,
-    "net": -301.68
+    "n": 14,
+    "win_rate": 7,
+    "avg_r": -0.62,
+    "net": -306.33
    },
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 11,
-    "win_rate": 18,
-    "avg_r": -0.43,
-    "net": -209.44
+    "n": 13,
+    "win_rate": 31,
+    "avg_r": -0.3,
+    "net": -176.86
    },
    {
     "feature": "Relative volume",
     "label": "over 10\u00d7 volume",
-    "n": 8,
-    "win_rate": 25,
-    "avg_r": -0.15,
-    "net": -98.74
+    "n": 9,
+    "win_rate": 22,
+    "avg_r": -0.25,
+    "net": -143.49
    },
    {
     "feature": "Share price",
@@ -692,26 +666,26 @@
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 30,
-    "win_rate": 13,
-    "avg_r": -0.46,
-    "net": -572.13
+    "n": 34,
+    "win_rate": 18,
+    "avg_r": -0.42,
+    "net": -588.95
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 22,
-    "win_rate": 14,
-    "avg_r": -0.37,
-    "net": -308.19
+    "n": 25,
+    "win_rate": 20,
+    "avg_r": -0.33,
+    "net": -320.36
    },
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 10,
-    "win_rate": 20,
-    "avg_r": -0.65,
-    "net": -301.67
+    "n": 11,
+    "win_rate": 18,
+    "avg_r": -0.6,
+    "net": -306.32
    }
   ]
  }
