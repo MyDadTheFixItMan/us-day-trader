@@ -143,22 +143,111 @@
  ],
  "day": {
   "date": "2026-12-04",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9390.14,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "DOCU",
+    "rvol": 18.87,
+    "or_high": 93.33000183105469,
+    "or_low": 86.20999908447266,
+    "or_open": 86.20999908447266,
+    "or_close": 91.1050033569336,
+    "atr": 3.4744,
+    "gap_pct": 12.37,
+    "news": null
+   },
+   {
+    "sym": "LYB",
+    "rvol": 6.46,
+    "or_high": 55.34000015258789,
+    "or_low": 54.45000076293945,
+    "or_open": 55.13999938964844,
+    "or_close": 55.310001373291016,
+    "atr": 1.945,
+    "gap_pct": 0.05,
+    "news": null
+   },
+   {
+    "sym": "AKAM",
+    "rvol": 5.89,
+    "or_high": 108.13999938964844,
+    "or_low": 104.1500015258789,
+    "or_open": 105.1500015258789,
+    "or_close": 107.43499755859375,
+    "atr": 5.0664,
+    "gap_pct": 3.66,
+    "news": null
+   },
+   {
+    "sym": "VEEV",
+    "rvol": 5.3,
+    "or_high": 270.8800048828125,
+    "or_low": 243.77000427246094,
+    "or_open": 243.77000427246094,
+    "or_close": 270.56890869140625,
+    "atr": 9.7407,
+    "gap_pct": -8.86,
+    "news": null
+   },
+   {
+    "sym": "VSXY",
+    "rvol": 4.41,
+    "or_high": 75.94999694824219,
+    "or_low": 72.98999786376953,
+    "or_open": 73.59549713134766,
+    "or_close": 75.55000305175781,
+    "atr": 7.8406,
+    "gap_pct": 6.26,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.73,
+  "last_ts": "2026-12-04T09:40:00-05:00",
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: DOCU (18.87x), LYB (6.46x), AKAM (5.89x), VEEV (5.3x), VSXY (4.41x)"
+  ],
+  "tracks": {
+   "AKAM": {
+    "pv": 185806658.22743732,
+    "v": 1743031.0,
+    "low": 104.1500015258789,
+    "vwap": 106.5997439101412
+   },
+   "VEEV": {
+    "pv": 88629883.95979819,
+    "v": 341882.0,
+    "low": 243.77000427246094,
+    "vwap": 259.2411532628164
+   },
+   "LYB": {
+    "pv": 70417396.49568048,
+    "v": 1285417.0,
+    "low": 54.45000076293945,
+    "vwap": 54.78175292195488
+   },
+   "DOCU": {
+    "pv": 182065164.67080945,
+    "v": 2011217.0,
+    "low": 86.20999908447266,
+    "vwap": 90.52487358192052
+   },
+   "VSXY": {
+    "pv": 67374342.98955026,
+    "v": 904176.0,
+    "low": 72.98999786376953,
+    "vwap": 74.51463320144559
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-12-04T09:40:05.757564-05:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-04T09:45:06.034752-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
