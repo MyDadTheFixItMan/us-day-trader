@@ -150,129 +150,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-04",
-  "phase": "closed",
-  "start_equity": 9390.14,
+  "date": "2026-12-07",
+  "phase": "waiting_open",
+  "start_equity": 9373.32,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "DOCU",
-    "rvol": 18.87,
-    "or_high": 93.33000183105469,
-    "or_low": 86.20999908447266,
-    "or_open": 86.20999908447266,
-    "or_close": 91.1050033569336,
-    "atr": 3.4744,
-    "gap_pct": 12.37,
-    "news": null
-   },
-   {
-    "sym": "LYB",
-    "rvol": 6.46,
-    "or_high": 55.34000015258789,
-    "or_low": 54.45000076293945,
-    "or_open": 55.13999938964844,
-    "or_close": 55.310001373291016,
-    "atr": 1.945,
-    "gap_pct": 0.05,
-    "news": null
-   },
-   {
-    "sym": "AKAM",
-    "rvol": 5.89,
-    "or_high": 108.13999938964844,
-    "or_low": 104.1500015258789,
-    "or_open": 105.1500015258789,
-    "or_close": 107.43499755859375,
-    "atr": 5.0664,
-    "gap_pct": 3.66,
-    "news": null
-   },
-   {
-    "sym": "VEEV",
-    "rvol": 5.3,
-    "or_high": 270.8800048828125,
-    "or_low": 243.77000427246094,
-    "or_open": 243.77000427246094,
-    "or_close": 270.56890869140625,
-    "atr": 9.7407,
-    "gap_pct": -8.86,
-    "news": null
-   },
-   {
-    "sym": "VSXY",
-    "rvol": 4.41,
-    "or_high": 75.94999694824219,
-    "or_low": 72.98999786376953,
-    "or_open": 73.59549713134766,
-    "or_close": 75.55000305175781,
-    "atr": 7.8406,
-    "gap_pct": 6.26,
-    "news": null
-   }
-  ],
-  "entered": [
-   "LYB",
-   "VEEV",
-   "VSXY",
-   "DOCU"
-  ],
-  "realized": -16.82,
-  "losses_in_row": 1,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.73,
-  "last_ts": "2026-12-04T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: DOCU (18.87x), LYB (6.46x), AKAM (5.89x), VEEV (5.3x), VSXY (4.41x)",
-   "09:45 BUY 42 LYB @ $55.380, stop $54.450 (breakout above $55.340)",
-   "09:45 BUY 8 VEEV @ $271.030, stop $266.150 (breakout above $270.880)",
-   "09:45 BUY 15 VSXY @ $76.000, stop $72.980 (breakout above $75.950)",
-   "09:50 BUY 25 DOCU @ $93.390, stop $91.650 (breakout above $93.330)",
-   "09:55 SELL 25 DOCU @ $91.600 (Stop loss) net $-44.75",
-   "15:50 SELL 42 LYB @ $55.510 (End of day exit) net $+5.46",
-   "15:50 SELL 8 VEEV @ $274.420 (End of day exit) net $+27.12",
-   "15:50 SELL 15 VSXY @ $75.690 (End of day exit) net $-4.65",
-   "15:50 Day closed. Equity $9,373.32 (-16.82).",
-   "16:27 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "AKAM": {
-    "pv": 878963515.0594634,
-    "v": 8168640.0,
-    "low": 104.1500015258789,
-    "vwap": 107.60218531597222
-   },
-   "VEEV": {
-    "pv": 589817088.9931438,
-    "v": 2189838.0,
-    "low": 243.77000427246094,
-    "vwap": 269.3427956739922
-   },
-   "LYB": {
-    "pv": 370835611.3956705,
-    "v": 6742120.0,
-    "low": 54.45000076293945,
-    "vwap": 55.00281979491176
-   },
-   "DOCU": {
-    "pv": 788516785.075101,
-    "v": 8783608.0,
-    "low": 86.20999908447266,
-    "vwap": 89.77139975680848
-   },
-   "VSXY": {
-    "pv": 472244517.4126713,
-    "v": 6220187.0,
-    "low": 72.98999786376953,
-    "vwap": 75.92127333353022
-   }
-  },
-  "end_equity": 9373.32,
-  "reviewed": true
+   "21:55 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,373.32",
- "last_run": "2026-12-04T16:27:49.257155-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-07T21:55:19.132245-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
