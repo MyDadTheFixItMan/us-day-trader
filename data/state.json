@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 9373.32,
+ "cash": 9347.99,
  "created": "2026-11-10T15:25:56.794810-05:00",
  "positions": [],
  "daily": [
@@ -155,26 +155,100 @@
    "pnl": 0.0,
    "trades": 0,
    "market_change_pct": 0.26
+  },
+  {
+   "date": "2026-12-08",
+   "start_equity": 9373.32,
+   "end_equity": 9347.99,
+   "pnl": -25.33,
+   "trades": 2,
+   "market_change_pct": -0.01
   }
  ],
  "day": {
   "date": "2026-12-08",
-  "phase": "waiting_open",
+  "phase": "closed",
   "start_equity": 9373.32,
   "universe_size": 501,
-  "watchlist": [],
-  "entered": [],
-  "realized": 0.0,
+  "watchlist": [
+   {
+    "sym": "CHTR",
+    "rvol": 5.21,
+    "or_high": 176.5800018310547,
+    "or_low": 166.6699981689453,
+    "or_open": 167.38999938964844,
+    "or_close": 174.6750030517578,
+    "atr": 7.9786,
+    "gap_pct": 4.61,
+    "news": null
+   },
+   {
+    "sym": "CI",
+    "rvol": 5.14,
+    "or_high": 273.7300109863281,
+    "or_low": 268.510009765625,
+    "or_open": 268.8500061035156,
+    "or_close": 270.5299987792969,
+    "atr": 7.5843,
+    "gap_pct": -0.29,
+    "news": null
+   },
+   {
+    "sym": "CMCSA",
+    "rvol": 4.28,
+    "or_high": 27.084999084472656,
+    "or_low": 26.1200008392334,
+    "or_open": 26.225000381469727,
+    "or_close": 26.940000534057617,
+    "atr": 0.6993,
+    "gap_pct": 4.23,
+    "news": null
+   }
+  ],
+  "entered": [
+   "CMCSA",
+   "CHTR"
+  ],
+  "realized": -25.33,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.01,
+  "last_ts": "2026-12-08T15:50:00-05:00",
   "log": [
-   "19:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "19:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: CHTR (5.21x), CI (5.14x), CMCSA (4.28x)",
+   "09:45 BUY 86 CMCSA @ $27.110, stop $26.760 (breakout above $27.085)",
+   "09:50 BUY 11 CHTR @ $176.840, stop $172.850 (breakout above $176.580)",
+   "12:05 SELL 86 CMCSA @ $26.740 (Stop loss) net $-31.82",
+   "15:50 SELL 11 CHTR @ $177.430 (End of day exit) net $+6.49",
+   "15:50 Day closed. Equity $9,347.99 (-25.33).",
+   "19:38 Daily review done. See 'Learning from losses' on the dashboard."
+  ],
+  "tracks": {
+   "CMCSA": {
+    "pv": 1967898228.161758,
+    "v": 72715383.0,
+    "low": 26.1200008392334,
+    "vwap": 27.063025002037847
+   },
+   "CI": {
+    "pv": 383054938.56646734,
+    "v": 1419527.0,
+    "low": 267.42999267578125,
+    "vwap": 269.84688460766677
+   },
+   "CHTR": {
+    "pv": 881908909.0567781,
+    "v": 4957997.0,
+    "low": 166.6699981689453,
+    "vwap": 177.8760473345946
+   }
+  },
+  "end_equity": 9347.99,
+  "reviewed": true
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-08T19:00:14.056593-05:00",
+ "status": "Day finished. Equity $9,347.99",
+ "last_run": "2026-12-08T19:38:27.288287-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
@@ -428,6 +502,15 @@
      "The S&P 500 was down at the open: breakouts struggle when the market is weak.",
      "Big opening gap: much of the move had already happened before the breakout."
     ]
+   },
+   {
+    "trade_id": 37,
+    "date": "2026-12-08",
+    "sym": "CMCSA",
+    "net": -31.82,
+    "notes": [
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak."
+    ]
    }
   ],
   "changes": [
@@ -472,18 +555,18 @@
    {
     "feature": "Entry time",
     "label": "before 10:00",
-    "n": 28,
-    "win_rate": 21,
+    "n": 30,
+    "win_rate": 23,
     "avg_r": -0.48,
-    "net": -486.35
+    "net": -511.68
    },
    {
     "feature": "Market at open",
     "label": "market down",
-    "n": 18,
-    "win_rate": 28,
-    "avg_r": -0.22,
-    "net": -231.66
+    "n": 20,
+    "win_rate": 30,
+    "avg_r": -0.24,
+    "net": -256.99
    },
    {
     "feature": "Market at open",
@@ -504,10 +587,10 @@
    {
     "feature": "Opening gap",
     "label": "gap 2\u20135%",
-    "n": 7,
-    "win_rate": 14,
-    "avg_r": -0.73,
-    "net": -238.48
+    "n": 9,
+    "win_rate": 22,
+    "avg_r": -0.67,
+    "net": -263.81
    },
    {
     "feature": "Opening gap",
@@ -528,26 +611,26 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 36,
-    "win_rate": 19,
-    "avg_r": -0.41,
-    "net": -626.68
+    "n": 38,
+    "win_rate": 21,
+    "avg_r": -0.42,
+    "net": -652.01
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 14,
+    "n": 15,
     "win_rate": 7,
-    "avg_r": -0.62,
-    "net": -306.33
+    "avg_r": -0.65,
+    "net": -338.15
    },
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 13,
-    "win_rate": 31,
-    "avg_r": -0.3,
-    "net": -176.86
+    "n": 14,
+    "win_rate": 36,
+    "avg_r": -0.27,
+    "net": -170.37
    },
    {
     "feature": "Relative volume",
@@ -568,26 +651,26 @@
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 34,
-    "win_rate": 18,
+    "n": 36,
+    "win_rate": 19,
     "avg_r": -0.42,
-    "net": -588.95
+    "net": -614.28
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 25,
-    "win_rate": 20,
-    "avg_r": -0.33,
-    "net": -320.36
+    "n": 26,
+    "win_rate": 19,
+    "avg_r": -0.36,
+    "net": -352.18
    },
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 11,
-    "win_rate": 18,
-    "avg_r": -0.6,
-    "net": -306.32
+    "n": 12,
+    "win_rate": 25,
+    "avg_r": -0.54,
+    "net": -299.83
    }
   ]
  }
