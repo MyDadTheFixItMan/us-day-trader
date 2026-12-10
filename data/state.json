@@ -166,89 +166,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-08",
-  "phase": "closed",
-  "start_equity": 9373.32,
+  "date": "2026-12-09",
+  "phase": "waiting_open",
+  "start_equity": 9347.99,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "CHTR",
-    "rvol": 5.21,
-    "or_high": 176.5800018310547,
-    "or_low": 166.6699981689453,
-    "or_open": 167.38999938964844,
-    "or_close": 174.6750030517578,
-    "atr": 7.9786,
-    "gap_pct": 4.61,
-    "news": null
-   },
-   {
-    "sym": "CI",
-    "rvol": 5.14,
-    "or_high": 273.7300109863281,
-    "or_low": 268.510009765625,
-    "or_open": 268.8500061035156,
-    "or_close": 270.5299987792969,
-    "atr": 7.5843,
-    "gap_pct": -0.29,
-    "news": null
-   },
-   {
-    "sym": "CMCSA",
-    "rvol": 4.28,
-    "or_high": 27.084999084472656,
-    "or_low": 26.1200008392334,
-    "or_open": 26.225000381469727,
-    "or_close": 26.940000534057617,
-    "atr": 0.6993,
-    "gap_pct": 4.23,
-    "news": null
-   }
-  ],
-  "entered": [
-   "CMCSA",
-   "CHTR"
-  ],
-  "realized": -25.33,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.01,
-  "last_ts": "2026-12-08T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "19:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: CHTR (5.21x), CI (5.14x), CMCSA (4.28x)",
-   "09:45 BUY 86 CMCSA @ $27.110, stop $26.760 (breakout above $27.085)",
-   "09:50 BUY 11 CHTR @ $176.840, stop $172.850 (breakout above $176.580)",
-   "12:05 SELL 86 CMCSA @ $26.740 (Stop loss) net $-31.82",
-   "15:50 SELL 11 CHTR @ $177.430 (End of day exit) net $+6.49",
-   "15:50 Day closed. Equity $9,347.99 (-25.33).",
-   "19:38 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "CMCSA": {
-    "pv": 1967898228.161758,
-    "v": 72715383.0,
-    "low": 26.1200008392334,
-    "vwap": 27.063025002037847
-   },
-   "CI": {
-    "pv": 383054938.56646734,
-    "v": 1419527.0,
-    "low": 267.42999267578125,
-    "vwap": 269.84688460766677
-   },
-   "CHTR": {
-    "pv": 881908909.0567781,
-    "v": 4957997.0,
-    "low": 166.6699981689453,
-    "vwap": 177.8760473345946
-   }
-  },
-  "end_equity": 9347.99,
-  "reviewed": true
+   "23:02 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,347.99",
- "last_run": "2026-12-08T19:38:27.288287-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-09T23:02:57.820226-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
