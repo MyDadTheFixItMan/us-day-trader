@@ -1,8 +1,29 @@
 {
  "start_capital": 10000,
- "cash": 9317.58,
+ "cash": 7114.58,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "LUV",
+   "qty": 50,
+   "entry": 44.06,
+   "entry_time": "2026-12-11T09:50:00-05:00",
+   "stop": 43.19,
+   "initial_stop": 43.19,
+   "risk_ps": 0.87,
+   "high": 44.150001525878906,
+   "last": 44.064998626708984,
+   "fees": 0.0,
+   "rvol": 4.03,
+   "atr": 1.7207,
+   "stop_note": "initial",
+   "gap_pct": 4.79,
+   "stop_pct": 1.97,
+   "market_pct": -0.02,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-10",
@@ -213,39 +234,42 @@
     "news": null
    }
   ],
-  "entered": [],
+  "entered": [
+   "LUV"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -0.02,
-  "last_ts": "2026-12-11T09:45:00-05:00",
+  "last_ts": "2026-12-11T09:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: LUV (4.03x), AAL (3.26x), UAL (3.17x)"
+   "Stocks in play: LUV (4.03x), AAL (3.26x), UAL (3.17x)",
+   "09:50 BUY 50 LUV @ $44.060, stop $43.190 (breakout above $44.020)"
   ],
   "tracks": {
    "AAL": {
-    "pv": 127860511.77105077,
-    "v": 10240864.0,
+    "pv": 141021981.35716373,
+    "v": 11286371.0,
     "low": 12.260000228881836,
-    "vwap": 12.485324653374049
+    "vwap": 12.494891525111457
    },
    "UAL": {
-    "pv": 88354915.90709178,
-    "v": 811630.0,
+    "pv": 98936152.64815521,
+    "v": 908327.0,
     "low": 107.0,
-    "vwap": 108.86107697730712
+    "vwap": 108.92129447671952
    },
    "LUV": {
-    "pv": 28407448.468181606,
-    "v": 654173.0,
+    "pv": 31470400.110056557,
+    "v": 723804.0,
     "low": 42.650001525878906,
-    "vwap": 43.424978512078006
+    "vwap": 43.479174072064474
    }
   }
  },
  "status": "Watching 3 stocks in play for breakouts",
- "last_run": "2026-12-11T09:50:06.371692-05:00",
+ "last_run": "2026-12-11T09:55:06.259497-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
