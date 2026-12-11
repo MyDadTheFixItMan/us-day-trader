@@ -175,22 +175,77 @@
  ],
  "day": {
   "date": "2026-12-11",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9317.58,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "LUV",
+    "rvol": 4.03,
+    "or_high": 44.02000045776367,
+    "or_low": 42.650001525878906,
+    "or_open": 42.900001525878906,
+    "or_close": 43.713401794433594,
+    "atr": 1.7207,
+    "gap_pct": 4.79,
+    "news": null
+   },
+   {
+    "sym": "AAL",
+    "rvol": 3.26,
+    "or_high": 12.649999618530273,
+    "or_low": 12.260000228881836,
+    "or_open": 12.449999809265137,
+    "or_close": 12.555100440979004,
+    "atr": 0.5579,
+    "gap_pct": 5.33,
+    "news": null
+   },
+   {
+    "sym": "UAL",
+    "rvol": 3.17,
+    "or_high": 110.19000244140625,
+    "or_low": 107.0,
+    "or_open": 107.26499938964844,
+    "or_close": 109.12000274658203,
+    "atr": 4.7064,
+    "gap_pct": 5.01,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.02,
+  "last_ts": "2026-12-11T09:40:00-05:00",
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: LUV (4.03x), AAL (3.26x), UAL (3.17x)"
+  ],
+  "tracks": {
+   "AAL": {
+    "pv": 116817048.02376206,
+    "v": 9359033.0,
+    "low": 12.260000228881836,
+    "vwap": 12.481743362136031
+   },
+   "UAL": {
+    "pv": 81229806.28209178,
+    "v": 746287.0,
+    "low": 107.0,
+    "vwap": 108.84526500138925
+   },
+   "LUV": {
+    "pv": 25385953.964251198,
+    "v": 584724.0,
+    "low": 42.650001525878906,
+    "vwap": 43.41527620595563
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-12-11T09:40:05.787870-05:00",
+ "status": "Watching 3 stocks in play for breakouts",
+ "last_run": "2026-12-11T09:45:05.995630-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
