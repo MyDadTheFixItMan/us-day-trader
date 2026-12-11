@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 7114.58,
+ "cash": 3191.39,
  "created": "2026-11-10T15:25:56.794810-05:00",
  "positions": [
   {
@@ -11,14 +11,54 @@
    "stop": 43.19,
    "initial_stop": 43.19,
    "risk_ps": 0.87,
-   "high": 44.150001525878906,
-   "last": 44.064998626708984,
+   "high": 44.20000076293945,
+   "last": 44.08000183105469,
    "fees": 0.0,
    "rvol": 4.03,
    "atr": 1.7207,
    "stop_note": "initial",
    "gap_pct": 4.79,
    "stop_pct": 1.97,
+   "market_pct": -0.02,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "AAL",
+   "qty": 153,
+   "entry": 12.67,
+   "entry_time": "2026-12-11T09:55:00-05:00",
+   "stop": 12.39,
+   "initial_stop": 12.39,
+   "risk_ps": 0.28,
+   "high": 12.699999809265137,
+   "last": 12.664999961853027,
+   "fees": 0.0,
+   "rvol": 3.26,
+   "atr": 0.5579,
+   "stop_note": "initial",
+   "gap_pct": 5.33,
+   "stop_pct": 2.21,
+   "market_pct": -0.02,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "UAL",
+   "qty": 18,
+   "entry": 110.26,
+   "entry_time": "2026-12-11T09:55:00-05:00",
+   "stop": 107.9,
+   "initial_stop": 107.9,
+   "risk_ps": 2.36,
+   "high": 110.2300033569336,
+   "last": 109.97000122070312,
+   "fees": 0.0,
+   "rvol": 3.17,
+   "atr": 4.7064,
+   "stop_note": "initial",
+   "gap_pct": 5.01,
+   "stop_pct": 2.14,
    "market_pct": -0.02,
    "news_cat": null,
    "news_headline": null
@@ -235,41 +275,45 @@
    }
   ],
   "entered": [
-   "LUV"
+   "LUV",
+   "AAL",
+   "UAL"
   ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -0.02,
-  "last_ts": "2026-12-11T09:50:00-05:00",
+  "last_ts": "2026-12-11T09:55:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: LUV (4.03x), AAL (3.26x), UAL (3.17x)",
-   "09:50 BUY 50 LUV @ $44.060, stop $43.190 (breakout above $44.020)"
+   "09:50 BUY 50 LUV @ $44.060, stop $43.190 (breakout above $44.020)",
+   "09:55 BUY 153 AAL @ $12.670, stop $12.390 (breakout above $12.650)",
+   "09:55 BUY 18 UAL @ $110.260, stop $107.900 (breakout above $110.190)"
   ],
   "tracks": {
    "AAL": {
-    "pv": 141021981.35716373,
-    "v": 11286371.0,
+    "pv": 156512419.22065097,
+    "v": 12510747.0,
     "low": 12.260000228881836,
-    "vwap": 12.494891525111457
+    "vwap": 12.51023773565647
    },
    "UAL": {
-    "pv": 98936152.64815521,
-    "v": 908327.0,
+    "pv": 111509058.42400615,
+    "v": 1022718.0,
     "low": 107.0,
-    "vwap": 108.92129447671952
+    "vwap": 109.0320679053328
    },
    "LUV": {
-    "pv": 31470400.110056557,
-    "v": 723804.0,
+    "pv": 39574887.21565119,
+    "v": 907607.0,
     "low": 42.650001525878906,
-    "vwap": 43.479174072064474
+    "vwap": 43.60355001190074
    }
   }
  },
  "status": "Watching 3 stocks in play for breakouts",
- "last_run": "2026-12-11T09:55:06.259497-05:00",
+ "last_run": "2026-12-11T10:00:06.342688-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
