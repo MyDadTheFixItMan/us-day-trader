@@ -197,8 +197,8 @@
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
   ]
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-15T09:00:05.502442-05:00",
+ "status": "Building the opening range",
+ "last_run": "2026-12-15T09:30:05.679023-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
