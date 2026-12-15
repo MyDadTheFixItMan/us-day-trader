@@ -1,29 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 7785.83,
+ "cash": 9426.98,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "ORCL",
-   "qty": 15,
-   "entry": 109.49,
-   "entry_time": "2026-12-15T11:50:00-05:00",
-   "stop": 106.61,
-   "initial_stop": 106.61,
-   "risk_ps": 2.88,
-   "high": 110.29000091552734,
-   "last": 108.87999725341797,
-   "fees": 0.0,
-   "rvol": 5.84,
-   "atr": 5.7586,
-   "stop_note": "initial",
-   "gap_pct": 4.39,
-   "stop_pct": 2.63,
-   "market_pct": 0.42,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -200,11 +179,19 @@
    "pnl": 110.6,
    "trades": 3,
    "market_change_pct": -0.02
+  },
+  {
+   "date": "2026-12-15",
+   "start_equity": 9428.18,
+   "end_equity": 9426.98,
+   "pnl": -1.2,
+   "trades": 1,
+   "market_change_pct": 0.42
   }
  ],
  "day": {
   "date": "2026-12-15",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9428.18,
   "universe_size": 501,
   "watchlist": [
@@ -223,27 +210,32 @@
   "entered": [
    "ORCL"
   ],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "realized": -1.2,
+  "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 0.42,
-  "last_ts": "2026-12-15T15:45:00-05:00",
+  "last_ts": "2026-12-15T15:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: ORCL (5.84x)",
-   "11:50 BUY 15 ORCL @ $109.490, stop $106.610 (breakout above $109.420)"
+   "11:50 BUY 15 ORCL @ $109.490, stop $106.610 (breakout above $109.420)",
+   "15:50 SELL 15 ORCL @ $109.410 (End of day exit) net $-1.20",
+   "15:50 Day closed. Equity $9,426.98 (-1.20).",
+   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "ORCL": {
-    "pv": 9321098964.13066,
-    "v": 86320729.0,
+    "pv": 9478280853.70741,
+    "v": 87759860.0,
     "low": 101.58000183105469,
-    "vwap": 107.98216224669116
+    "vwap": 108.00246096230568
    }
-  }
+  },
+  "end_equity": 9426.98,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-15T15:50:05.970933-05:00",
+ "status": "Day finished. Equity $9,426.98",
+ "last_run": "2026-12-15T15:55:06.426522-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
@@ -524,6 +516,15 @@
     "notes": [
      "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
     ]
+   },
+   {
+    "trade_id": 45,
+    "date": "2026-12-15",
+    "sym": "ORCL",
+    "net": -1.2,
+    "notes": [
+     "Late entry: breakouts after 10:30am tend to have less follow-through."
+    ]
    }
   ],
   "changes": [
@@ -560,34 +561,34 @@
    {
     "feature": "Entry time",
     "label": "after 10:30",
-    "n": 3,
+    "n": 4,
     "win_rate": 0,
-    "avg_r": -0.84,
-    "net": -92.17
+    "avg_r": -0.64,
+    "net": -93.37
    },
    {
     "feature": "Entry time",
     "label": "before 10:00",
-    "n": 33,
-    "win_rate": 24,
-    "avg_r": -0.48,
-    "net": -542.09
+    "n": 36,
+    "win_rate": 31,
+    "avg_r": -0.37,
+    "net": -431.49
    },
    {
     "feature": "Market at open",
     "label": "market down",
-    "n": 20,
-    "win_rate": 30,
-    "avg_r": -0.24,
-    "net": -256.99
+    "n": 23,
+    "win_rate": 39,
+    "avg_r": -0.1,
+    "net": -146.39
    },
    {
     "feature": "Market at open",
     "label": "market up",
-    "n": 21,
+    "n": 22,
     "win_rate": 14,
-    "avg_r": -0.59,
-    "net": -425.43
+    "avg_r": -0.57,
+    "net": -426.63
    },
    {
     "feature": "Opening gap",
@@ -600,18 +601,18 @@
    {
     "feature": "Opening gap",
     "label": "gap 2\u20135%",
-    "n": 9,
-    "win_rate": 22,
-    "avg_r": -0.67,
-    "net": -263.81
+    "n": 11,
+    "win_rate": 27,
+    "avg_r": -0.52,
+    "net": -252.51
    },
    {
     "feature": "Opening gap",
     "label": "gap over 5%",
-    "n": 8,
-    "win_rate": 12,
-    "avg_r": -0.12,
-    "net": -93.09
+    "n": 10,
+    "win_rate": 30,
+    "avg_r": 0.13,
+    "net": 5.01
    },
    {
     "feature": "Opening gap",
@@ -624,26 +625,26 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 41,
-    "win_rate": 22,
-    "avg_r": -0.42,
-    "net": -682.42
+    "n": 45,
+    "win_rate": 27,
+    "avg_r": -0.33,
+    "net": -573.02
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 17,
-    "win_rate": 6,
-    "avg_r": -0.7,
-    "net": -390.16
+    "n": 20,
+    "win_rate": 20,
+    "avg_r": -0.46,
+    "net": -279.56
    },
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 15,
-    "win_rate": 40,
-    "avg_r": -0.21,
-    "net": -148.77
+    "n": 16,
+    "win_rate": 38,
+    "avg_r": -0.2,
+    "net": -149.97
    },
    {
     "feature": "Relative volume",
@@ -656,34 +657,34 @@
    {
     "feature": "Share price",
     "label": "$5\u2013$20",
-    "n": 2,
-    "win_rate": 50,
-    "avg_r": -0.36,
-    "net": -37.73
+    "n": 3,
+    "win_rate": 67,
+    "avg_r": 0.14,
+    "net": 11.23
    },
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 39,
-    "win_rate": 21,
-    "avg_r": -0.42,
-    "net": -644.69
+    "n": 42,
+    "win_rate": 24,
+    "avg_r": -0.36,
+    "net": -584.25
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 29,
-    "win_rate": 21,
-    "avg_r": -0.37,
-    "net": -382.59
+    "n": 30,
+    "win_rate": 23,
+    "avg_r": -0.35,
+    "net": -370.09
    },
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 12,
-    "win_rate": 25,
-    "avg_r": -0.54,
-    "net": -299.83
+    "n": 15,
+    "win_rate": 33,
+    "avg_r": -0.28,
+    "net": -202.93
    }
   ]
  }
