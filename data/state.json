@@ -1,69 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 3191.39,
+ "cash": 9428.18,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "LUV",
-   "qty": 50,
-   "entry": 44.06,
-   "entry_time": "2026-12-11T09:50:00-05:00",
-   "stop": 43.19,
-   "initial_stop": 43.19,
-   "risk_ps": 0.87,
-   "high": 44.97999954223633,
-   "last": 44.34000015258789,
-   "fees": 0.0,
-   "rvol": 4.03,
-   "atr": 1.7207,
-   "stop_note": "initial",
-   "gap_pct": 4.79,
-   "stop_pct": 1.97,
-   "market_pct": -0.02,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "AAL",
-   "qty": 153,
-   "entry": 12.67,
-   "entry_time": "2026-12-11T09:55:00-05:00",
-   "stop": 12.39,
-   "initial_stop": 12.39,
-   "risk_ps": 0.28,
-   "high": 13.039999961853027,
-   "last": 12.999500274658203,
-   "fees": 0.0,
-   "rvol": 3.26,
-   "atr": 0.5579,
-   "stop_note": "initial",
-   "gap_pct": 5.33,
-   "stop_pct": 2.21,
-   "market_pct": -0.02,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "UAL",
-   "qty": 18,
-   "entry": 110.26,
-   "entry_time": "2026-12-11T09:55:00-05:00",
-   "stop": 107.9,
-   "initial_stop": 107.9,
-   "risk_ps": 2.36,
-   "high": 113.77999877929688,
-   "last": 113.05000305175781,
-   "fees": 0.0,
-   "rvol": 3.17,
-   "atr": 4.7064,
-   "stop_note": "initial",
-   "gap_pct": 5.01,
-   "stop_pct": 2.14,
-   "market_pct": -0.02,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -232,88 +171,34 @@
    "pnl": -30.41,
    "trades": 3,
    "market_change_pct": 0.19
+  },
+  {
+   "date": "2026-12-11",
+   "start_equity": 9317.58,
+   "end_equity": 9428.18,
+   "pnl": 110.6,
+   "trades": 3,
+   "market_change_pct": -0.02
   }
  ],
  "day": {
-  "date": "2026-12-11",
-  "phase": "trading",
-  "start_equity": 9317.58,
+  "date": "2026-12-15",
+  "phase": "waiting_open",
+  "start_equity": 9428.18,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "LUV",
-    "rvol": 4.03,
-    "or_high": 44.02000045776367,
-    "or_low": 42.650001525878906,
-    "or_open": 42.900001525878906,
-    "or_close": 43.713401794433594,
-    "atr": 1.7207,
-    "gap_pct": 4.79,
-    "news": null
-   },
-   {
-    "sym": "AAL",
-    "rvol": 3.26,
-    "or_high": 12.649999618530273,
-    "or_low": 12.260000228881836,
-    "or_open": 12.449999809265137,
-    "or_close": 12.555100440979004,
-    "atr": 0.5579,
-    "gap_pct": 5.33,
-    "news": null
-   },
-   {
-    "sym": "UAL",
-    "rvol": 3.17,
-    "or_high": 110.19000244140625,
-    "or_low": 107.0,
-    "or_open": 107.26499938964844,
-    "or_close": 109.12000274658203,
-    "atr": 4.7064,
-    "gap_pct": 5.01,
-    "news": null
-   }
-  ],
-  "entered": [
-   "LUV",
-   "AAL",
-   "UAL"
-  ],
+  "watchlist": [],
+  "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.02,
-  "last_ts": "2026-12-11T12:55:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: LUV (4.03x), AAL (3.26x), UAL (3.17x)",
-   "09:50 BUY 50 LUV @ $44.060, stop $43.190 (breakout above $44.020)",
-   "09:55 BUY 153 AAL @ $12.670, stop $12.390 (breakout above $12.650)",
-   "09:55 BUY 18 UAL @ $110.260, stop $107.900 (breakout above $110.190)"
-  ],
-  "tracks": {
-   "AAL": {
-    "pv": 858866246.2241443,
-    "v": 67131097.0,
-    "low": 12.260000228881836,
-    "vwap": 12.793865802969737
-   },
-   "UAL": {
-    "pv": 437876909.79363,
-    "v": 3926846.0,
-    "low": 107.0,
-    "vwap": 111.50855159423874
-   },
-   "LUV": {
-    "pv": 139472132.12949497,
-    "v": 3153559.0,
-    "low": 42.650001525878906,
-    "vwap": 44.226897968135354
-   }
-  }
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Market closed today",
- "last_run": "2026-12-12T01:29:42.505592-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-15T09:00:05.502442-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
