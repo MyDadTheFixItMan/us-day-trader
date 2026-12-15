@@ -12,7 +12,7 @@
    "initial_stop": 106.61,
    "risk_ps": 2.88,
    "high": 110.0,
-   "last": 109.37999725341797,
+   "last": 109.56500244140625,
    "fees": 0.0,
    "rvol": 5.84,
    "atr": 5.7586,
@@ -227,7 +227,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.42,
-  "last_ts": "2026-12-15T12:15:00-05:00",
+  "last_ts": "2026-12-15T12:20:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: ORCL (5.84x)",
@@ -235,15 +235,15 @@
   ],
   "tracks": {
    "ORCL": {
-    "pv": 6334183176.655701,
-    "v": 58978285.0,
+    "pv": 6395776475.405701,
+    "v": 59540995.0,
     "low": 101.58000183105469,
-    "vwap": 107.39856502534282
+    "vwap": 107.4180314824383
    }
   }
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-15T12:20:05.539693-05:00",
+ "last_run": "2026-12-15T12:25:05.901291-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
