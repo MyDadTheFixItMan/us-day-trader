@@ -1,8 +1,29 @@
 {
  "start_capital": 10000,
- "cash": 9428.18,
+ "cash": 7785.83,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "ORCL",
+   "qty": 15,
+   "entry": 109.49,
+   "entry_time": "2026-12-15T11:50:00-05:00",
+   "stop": 106.61,
+   "initial_stop": 106.61,
+   "risk_ps": 2.88,
+   "high": 110.0,
+   "last": 109.76000213623047,
+   "fees": 0.0,
+   "rvol": 5.84,
+   "atr": 5.7586,
+   "stop_note": "initial",
+   "gap_pct": 4.39,
+   "stop_pct": 2.63,
+   "market_pct": 0.42,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-10",
@@ -199,27 +220,30 @@
     "news": null
    }
   ],
-  "entered": [],
+  "entered": [
+   "ORCL"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.42,
-  "last_ts": "2026-12-15T11:45:00-05:00",
+  "last_ts": "2026-12-15T11:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: ORCL (5.84x)"
+   "Stocks in play: ORCL (5.84x)",
+   "11:50 BUY 15 ORCL @ $109.490, stop $106.610 (breakout above $109.420)"
   ],
   "tracks": {
    "ORCL": {
-    "pv": 5711980305.998965,
-    "v": 53282415.0,
+    "pv": 5966123454.998965,
+    "v": 55603357.0,
     "low": 101.58000183105469,
-    "vwap": 107.20197847636908
+    "vwap": 107.29790028682918
    }
   }
  },
  "status": "Watching 1 stocks in play for breakouts",
- "last_run": "2026-12-15T11:50:06.145389-05:00",
+ "last_run": "2026-12-15T11:55:05.557283-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
