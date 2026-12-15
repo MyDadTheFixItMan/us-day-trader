@@ -183,22 +183,43 @@
  ],
  "day": {
   "date": "2026-12-15",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9428.18,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "ORCL",
+    "rvol": 5.84,
+    "or_high": 109.41999816894531,
+    "or_low": 101.58000183105469,
+    "or_open": 102.93000030517578,
+    "or_close": 107.52999877929688,
+    "atr": 5.7586,
+    "gap_pct": 4.39,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.42,
+  "last_ts": "2026-12-15T09:40:00-05:00",
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: ORCL (5.84x)"
+  ],
+  "tracks": {
+   "ORCL": {
+    "pv": 2690656075.065882,
+    "v": 25184061.0,
+    "low": 101.58000183105469,
+    "vwap": 106.83964254477792
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-12-15T09:40:06.154335-05:00",
+ "status": "Watching 1 stocks in play for breakouts",
+ "last_run": "2026-12-15T09:45:06.277553-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
