@@ -204,22 +204,22 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.42,
-  "last_ts": "2026-12-15T10:50:00-05:00",
+  "last_ts": "2026-12-15T10:55:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: ORCL (5.84x)"
   ],
   "tracks": {
    "ORCL": {
-    "pv": 4760499708.328304,
-    "v": 44470002.0,
+    "pv": 4877779451.871227,
+    "v": 45567921.0,
     "low": 101.58000183105469,
-    "vwap": 107.04968505124656
+    "vwap": 107.04415178105728
    }
   }
  },
  "status": "Watching 1 stocks in play for breakouts",
- "last_run": "2026-12-15T10:55:05.705092-05:00",
+ "last_run": "2026-12-15T11:00:06.122605-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
