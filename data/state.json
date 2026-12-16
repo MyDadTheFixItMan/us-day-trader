@@ -212,22 +212,22 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.37,
-  "last_ts": "2026-12-16T12:15:00-05:00",
+  "last_ts": "2026-12-16T12:20:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: CLF (3.68x)"
   ],
   "tracks": {
    "CLF": {
-    "pv": 81287073.26171683,
-    "v": 7608237.0,
+    "pv": 81935331.01704215,
+    "v": 7669509.0,
     "low": 10.505000114440918,
-    "vwap": 10.684087951218768
+    "vwap": 10.683256387995913
    }
   }
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-16T12:20:06.343759-05:00",
+ "last_run": "2026-12-16T12:25:05.783561-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
