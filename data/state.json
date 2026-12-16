@@ -212,22 +212,22 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.37,
-  "last_ts": "2026-12-16T09:45:00-05:00",
+  "last_ts": "2026-12-16T09:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: CLF (3.68x)"
   ],
   "tracks": {
    "CLF": {
-    "pv": 31749636.1299448,
-    "v": 2937969.0,
-    "low": 10.609999656677246,
-    "vwap": 10.806661380683323
+    "pv": 34938990.539113045,
+    "v": 3238332.0,
+    "low": 10.569999694824219,
+    "vwap": 10.789193491931353
    }
   }
  },
  "status": "Watching 1 stocks in play for breakouts",
- "last_run": "2026-12-16T09:50:06.203150-05:00",
+ "last_run": "2026-12-16T09:55:05.637482-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
