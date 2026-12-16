@@ -187,11 +187,19 @@
    "pnl": -1.2,
    "trades": 1,
    "market_change_pct": 0.42
+  },
+  {
+   "date": "2026-12-16",
+   "start_equity": 9426.98,
+   "end_equity": 9426.98,
+   "pnl": 0.0,
+   "trades": 0,
+   "market_change_pct": 0.37
   }
  ],
  "day": {
   "date": "2026-12-16",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9426.98,
   "universe_size": 501,
   "watchlist": [
@@ -212,22 +220,26 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.37,
-  "last_ts": "2026-12-16T12:50:00-05:00",
+  "last_ts": "2026-12-16T15:50:00-05:00",
   "log": [
    "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: CLF (3.68x)"
+   "Stocks in play: CLF (3.68x)",
+   "15:50 Day closed. Equity $9,426.98 (+0.00).",
+   "16:39 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "CLF": {
-    "pv": 86361421.85913943,
-    "v": 8088788.0,
-    "low": 10.505000114440918,
-    "vwap": 10.676682570879523
+    "pv": 155805349.99240717,
+    "v": 14641466.0,
+    "low": 10.489999771118164,
+    "vwap": 10.641376347997337
    }
-  }
+  },
+  "end_equity": 9426.98,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-16T12:55:07.454080-05:00",
+ "status": "Day finished. Equity $9,426.98",
+ "last_run": "2026-12-16T16:39:49.820700-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
