@@ -190,52 +190,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-15",
-  "phase": "closed",
-  "start_equity": 9428.18,
+  "date": "2026-12-16",
+  "phase": "waiting_open",
+  "start_equity": 9426.98,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "ORCL",
-    "rvol": 5.84,
-    "or_high": 109.41999816894531,
-    "or_low": 101.58000183105469,
-    "or_open": 102.93000030517578,
-    "or_close": 107.52999877929688,
-    "atr": 5.7586,
-    "gap_pct": 4.39,
-    "news": null
-   }
-  ],
-  "entered": [
-   "ORCL"
-  ],
-  "realized": -1.2,
-  "losses_in_row": 1,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.42,
-  "last_ts": "2026-12-15T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: ORCL (5.84x)",
-   "11:50 BUY 15 ORCL @ $109.490, stop $106.610 (breakout above $109.420)",
-   "15:50 SELL 15 ORCL @ $109.410 (End of day exit) net $-1.20",
-   "15:50 Day closed. Equity $9,426.98 (-1.20).",
-   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "ORCL": {
-    "pv": 9478280853.70741,
-    "v": 87759860.0,
-    "low": 101.58000183105469,
-    "vwap": 108.00246096230568
-   }
-  },
-  "end_equity": 9426.98,
-  "reviewed": true
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,426.98",
- "last_run": "2026-12-15T15:55:06.426522-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-16T09:00:05.668520-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
