@@ -191,22 +191,43 @@
  ],
  "day": {
   "date": "2026-12-16",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9426.98,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "CLF",
+    "rvol": 3.68,
+    "or_high": 10.994799613952637,
+    "or_low": 10.609999656677246,
+    "or_open": 10.609999656677246,
+    "or_close": 10.6899995803833,
+    "atr": 0.6371,
+    "gap_pct": 4.33,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.37,
+  "last_ts": "2026-12-16T09:40:00-05:00",
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: CLF (3.68x)"
+  ],
+  "tracks": {
+   "CLF": {
+    "pv": 28385788.573949814,
+    "v": 2623002.0,
+    "low": 10.609999656677246,
+    "vwap": 10.821870732065706
+   }
+  }
  },
- "status": "Building the opening range",
- "last_run": "2026-12-16T09:40:06.326312-05:00",
+ "status": "Watching 1 stocks in play for breakouts",
+ "last_run": "2026-12-16T09:45:06.141693-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
