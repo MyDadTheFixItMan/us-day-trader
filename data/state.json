@@ -198,48 +198,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-16",
-  "phase": "closed",
+  "date": "2026-12-17",
+  "phase": "waiting_open",
   "start_equity": 9426.98,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "CLF",
-    "rvol": 3.68,
-    "or_high": 10.994799613952637,
-    "or_low": 10.609999656677246,
-    "or_open": 10.609999656677246,
-    "or_close": 10.6899995803833,
-    "atr": 0.6371,
-    "gap_pct": 4.33,
-    "news": null
-   }
-  ],
+  "watchlist": [],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.37,
-  "last_ts": "2026-12-16T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:00 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: CLF (3.68x)",
-   "15:50 Day closed. Equity $9,426.98 (+0.00).",
-   "16:39 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "CLF": {
-    "pv": 155805349.99240717,
-    "v": 14641466.0,
-    "low": 10.489999771118164,
-    "vwap": 10.641376347997337
-   }
-  },
-  "end_equity": 9426.98,
-  "reviewed": true
+   "13:20 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,426.98",
- "last_run": "2026-12-16T16:39:49.820700-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-17T13:20:09.690336-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
