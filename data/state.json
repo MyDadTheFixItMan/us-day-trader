@@ -207,22 +207,24 @@
  ],
  "day": {
   "date": "2026-12-18",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9426.98,
   "universe_size": 501,
   "watchlist": [],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
-  "no_new_entries": false,
-  "market_change_pct": null,
+  "no_new_entries": true,
+  "market_change_pct": -1.09,
   "last_ts": null,
   "log": [
-   "13:03 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "13:03 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "09:40 S&P 500 -1.09% at the open: weak market, standing aside today."
+  ],
+  "tracks": {}
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-18T13:03:25.375175-05:00",
+ "status": "Standing aside today: S&P 500 opened -1.09%",
+ "last_run": "2026-12-18T13:10:05.643193-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
