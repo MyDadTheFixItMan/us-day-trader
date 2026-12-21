@@ -1033,5 +1033,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "End of day exit"
+ },
+ {
+  "id": 46,
+  "date": "2026-12-21",
+  "sym": "VST",
+  "qty": 15,
+  "entry_time": "2026-12-21T10:35:00-05:00",
+  "entry_price": 149.29,
+  "exit_time": "2026-12-21T15:50:00-05:00",
+  "exit_price": 148.54,
+  "initial_stop": 146.44,
+  "fees": 0.0,
+  "gross": -11.25,
+  "net": -11.25,
+  "pct": -0.5,
+  "r": -0.26,
+  "rvol": 4.05,
+  "gap_pct": 4.74,
+  "stop_pct": 1.91,
+  "market_pct": -0.18,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "End of day exit"
  }
 ]

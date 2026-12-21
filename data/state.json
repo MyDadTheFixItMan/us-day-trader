@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 9426.98,
+ "cash": 9415.73,
  "created": "2026-11-10T15:25:56.794810-05:00",
  "positions": [],
  "daily": [
@@ -211,26 +211,63 @@
    "pnl": 0.0,
    "trades": 0,
    "market_change_pct": -1.09
+  },
+  {
+   "date": "2026-12-21",
+   "start_equity": 9426.98,
+   "end_equity": 9415.73,
+   "pnl": -11.25,
+   "trades": 1,
+   "market_change_pct": -0.18
   }
  ],
  "day": {
   "date": "2026-12-21",
-  "phase": "waiting_open",
+  "phase": "closed",
   "start_equity": 9426.98,
   "universe_size": 501,
-  "watchlist": [],
-  "entered": [],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "watchlist": [
+   {
+    "sym": "VST",
+    "rvol": 4.05,
+    "or_high": 149.1999969482422,
+    "or_low": 144.50999450683594,
+    "or_open": 146.48500061035156,
+    "or_close": 146.83999633789062,
+    "atr": 5.6946,
+    "gap_pct": 4.74,
+    "news": null
+   }
+  ],
+  "entered": [
+   "VST"
+  ],
+  "realized": -11.25,
+  "losses_in_row": 1,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.18,
+  "last_ts": "2026-12-21T15:50:00-05:00",
   "log": [
-   "16:38 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "16:38 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: VST (4.05x)",
+   "10:35 BUY 15 VST @ $149.290, stop $146.440 (breakout above $149.200)",
+   "15:50 SELL 15 VST @ $148.540 (End of day exit) net $-11.25",
+   "15:50 Day closed. Equity $9,415.73 (-11.25).",
+   "16:45 Daily review done. See 'Learning from losses' on the dashboard."
+  ],
+  "tracks": {
+   "VST": {
+    "pv": 1012726831.0116372,
+    "v": 6831706.0,
+    "low": 144.50999450683594,
+    "vwap": 148.23922911958408
+   }
+  },
+  "end_equity": 9415.73,
+  "reviewed": true
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-21T16:38:18.022514-05:00",
+ "status": "Day finished. Equity $9,415.73",
+ "last_run": "2026-12-21T16:45:06.042558-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
@@ -520,6 +557,16 @@
     "notes": [
      "Late entry: breakouts after 10:30am tend to have less follow-through."
     ]
+   },
+   {
+    "trade_id": 46,
+    "date": "2026-12-21",
+    "sym": "VST",
+    "net": -11.25,
+    "notes": [
+     "Late entry: breakouts after 10:30am tend to have less follow-through.",
+     "The S&P 500 was down at the open: breakouts struggle when the market is weak."
+    ]
    }
   ],
   "changes": [
@@ -556,10 +603,10 @@
    {
     "feature": "Entry time",
     "label": "after 10:30",
-    "n": 4,
+    "n": 5,
     "win_rate": 0,
-    "avg_r": -0.64,
-    "net": -93.37
+    "avg_r": -0.56,
+    "net": -104.62
    },
    {
     "feature": "Entry time",
@@ -572,10 +619,10 @@
    {
     "feature": "Market at open",
     "label": "market down",
-    "n": 23,
-    "win_rate": 39,
+    "n": 24,
+    "win_rate": 38,
     "avg_r": -0.1,
-    "net": -146.39
+    "net": -157.64
    },
    {
     "feature": "Market at open",
@@ -596,10 +643,10 @@
    {
     "feature": "Opening gap",
     "label": "gap 2\u20135%",
-    "n": 11,
-    "win_rate": 27,
-    "avg_r": -0.52,
-    "net": -252.51
+    "n": 12,
+    "win_rate": 25,
+    "avg_r": -0.5,
+    "net": -263.76
    },
    {
     "feature": "Opening gap",
@@ -620,18 +667,18 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 45,
-    "win_rate": 27,
-    "avg_r": -0.33,
-    "net": -573.02
+    "n": 46,
+    "win_rate": 26,
+    "avg_r": -0.32,
+    "net": -584.27
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 20,
-    "win_rate": 20,
-    "avg_r": -0.46,
-    "net": -279.56
+    "n": 21,
+    "win_rate": 19,
+    "avg_r": -0.45,
+    "net": -290.81
    },
    {
     "feature": "Relative volume",
@@ -660,18 +707,18 @@
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 42,
-    "win_rate": 24,
+    "n": 43,
+    "win_rate": 23,
     "avg_r": -0.36,
-    "net": -584.25
+    "net": -595.5
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 30,
+    "n": 31,
     "win_rate": 23,
     "avg_r": -0.35,
-    "net": -370.09
+    "net": -381.34
    },
    {
     "feature": "Stop distance",
