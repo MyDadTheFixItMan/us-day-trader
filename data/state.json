@@ -1,8 +1,29 @@
 {
  "start_capital": 10000,
- "cash": 9415.73,
+ "cash": 7995.24,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "MP",
+   "qty": 35,
+   "entry": 39.67,
+   "entry_time": "2026-12-22T09:55:00-05:00",
+   "stop": 38.38,
+   "initial_stop": 38.38,
+   "risk_ps": 1.29,
+   "high": 42.439998626708984,
+   "last": 41.4900016784668,
+   "fees": 0.0,
+   "rvol": 7.37,
+   "atr": 2.5789,
+   "stop_note": "initial",
+   "gap_pct": 7.01,
+   "stop_pct": 3.25,
+   "market_pct": 0.07,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-10",
@@ -223,22 +244,100 @@
  ],
  "day": {
   "date": "2026-12-22",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9415.73,
   "universe_size": 501,
-  "watchlist": [],
-  "entered": [],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "watchlist": [
+   {
+    "sym": "MP",
+    "rvol": 7.37,
+    "or_high": 39.6349983215332,
+    "or_low": 37.560001373291016,
+    "or_open": 38.34000015258789,
+    "or_close": 39.25,
+    "atr": 2.5789,
+    "gap_pct": 7.01,
+    "news": null
+   },
+   {
+    "sym": "BJ",
+    "rvol": 5.12,
+    "or_high": 98.38999938964844,
+    "or_low": 95.0199966430664,
+    "or_open": 95.73999786376953,
+    "or_close": 96.7699966430664,
+    "atr": 2.562,
+    "gap_pct": 2.35,
+    "news": null
+   },
+   {
+    "sym": "CAG",
+    "rvol": 4.19,
+    "or_high": 13.145000457763672,
+    "or_low": 13.0,
+    "or_open": 13.0,
+    "or_close": 13.09000015258789,
+    "atr": 0.51,
+    "gap_pct": 1.4,
+    "news": null
+   },
+   {
+    "sym": "GILD",
+    "rvol": 3.23,
+    "or_high": 162.9600067138672,
+    "or_low": 160.0,
+    "or_open": 160.60499572753906,
+    "or_close": 162.14999389648438,
+    "atr": 3.9686,
+    "gap_pct": 3.18,
+    "news": null
+   }
+  ],
+  "entered": [
+   "CAG",
+   "MP"
+  ],
+  "realized": -32.04,
+  "losses_in_row": 1,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.07,
+  "last_ts": "2026-12-22T14:55:00-05:00",
   "log": [
-   "14:53 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "14:53 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: MP (7.37x), BJ (5.12x), CAG (4.19x), GILD (3.23x)",
+   "09:50 BUY 178 CAG @ $13.170, stop $13.000 (breakout above $13.145)",
+   "09:55 BUY 35 MP @ $39.670, stop $38.380 (breakout above $39.635)",
+   "10:45 SELL 178 CAG @ $12.990 (Stop loss) net $-32.04"
+  ],
+  "tracks": {
+   "GILD": {
+    "pv": 884792118.8553921,
+    "v": 5474475.0,
+    "low": 160.0,
+    "vwap": 161.62136439665758
+   },
+   "MP": {
+    "pv": 2774144637.786742,
+    "v": 67698952.0,
+    "low": 37.560001373291016,
+    "vwap": 40.977660005530694
+   },
+   "CAG": {
+    "pv": 246943558.80326304,
+    "v": 19038803.0,
+    "low": 12.734999656677246,
+    "vwap": 12.970540154402723
+   },
+   "BJ": {
+    "pv": 103365578.49713385,
+    "v": 1079241.0,
+    "low": 94.80500030517578,
+    "vwap": 95.77617834861152
+   }
+  }
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-22T14:53:08.665815-05:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-22T15:00:06.468107-05:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
