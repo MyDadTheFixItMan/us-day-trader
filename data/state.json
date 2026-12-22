@@ -1,29 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 7995.24,
+ "cash": 9418.69,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [
-  {
-   "sym": "MP",
-   "qty": 35,
-   "entry": 39.67,
-   "entry_time": "2026-12-22T09:55:00-05:00",
-   "stop": 38.38,
-   "initial_stop": 38.38,
-   "risk_ps": 1.29,
-   "high": 42.439998626708984,
-   "last": 40.763301849365234,
-   "fees": 0.0,
-   "rvol": 7.37,
-   "atr": 2.5789,
-   "stop_note": "initial",
-   "gap_pct": 7.01,
-   "stop_pct": 3.25,
-   "market_pct": 0.07,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-10",
@@ -240,11 +219,19 @@
    "pnl": -11.25,
    "trades": 1,
    "market_change_pct": -0.18
+  },
+  {
+   "date": "2026-12-22",
+   "start_equity": 9415.73,
+   "end_equity": 9418.69,
+   "pnl": 2.96,
+   "trades": 2,
+   "market_change_pct": 0.07
   }
  ],
  "day": {
   "date": "2026-12-22",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9415.73,
   "universe_size": 501,
   "watchlist": [
@@ -297,49 +284,54 @@
    "CAG",
    "MP"
   ],
-  "realized": -32.04,
-  "losses_in_row": 1,
+  "realized": 2.96,
+  "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.07,
-  "last_ts": "2026-12-22T15:45:00-05:00",
+  "last_ts": "2026-12-22T15:50:00-05:00",
   "log": [
    "14:53 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: MP (7.37x), BJ (5.12x), CAG (4.19x), GILD (3.23x)",
    "09:50 BUY 178 CAG @ $13.170, stop $13.000 (breakout above $13.145)",
    "09:55 BUY 35 MP @ $39.670, stop $38.380 (breakout above $39.635)",
-   "10:45 SELL 178 CAG @ $12.990 (Stop loss) net $-32.04"
+   "10:45 SELL 178 CAG @ $12.990 (Stop loss) net $-32.04",
+   "15:50 SELL 35 MP @ $40.670 (End of day exit) net $+35.00",
+   "15:50 Day closed. Equity $9,418.69 (+2.96).",
+   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "GILD": {
-    "pv": 1029820790.3077999,
-    "v": 6371285.0,
+    "pv": 1072398266.6782223,
+    "v": 6634958.0,
     "low": 160.0,
-    "vwap": 161.63470796045067
+    "vwap": 161.62849360587094
    },
    "MP": {
-    "pv": 2912274979.3411055,
-    "v": 71079310.0,
+    "pv": 2933453813.6174054,
+    "v": 71598503.0,
     "low": 37.560001373291016,
-    "vwap": 40.972189788295715
+    "vwap": 40.970881941727264
    },
    "CAG": {
-    "pv": 276016544.2855867,
-    "v": 21308092.0,
+    "pv": 279432544.01913774,
+    "v": 21574516.0,
     "low": 12.734999656677246,
-    "vwap": 12.953602053416454
+    "vwap": 12.951972782107267
    },
    "BJ": {
-    "pv": 130516058.50847875,
-    "v": 1361482.0,
+    "pv": 135529009.59835303,
+    "v": 1413598.0,
     "low": 94.80500030517578,
-    "vwap": 95.86322735701151
+    "vwap": 95.87521317825367
    }
-  }
+  },
+  "end_equity": 9418.69,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-22T15:50:06.255966-05:00",
+ "status": "Day finished. Equity $9,418.69",
+ "last_run": "2026-12-22T15:55:05.792217-05:00",
  "learning": {
-  "risk_multiplier": 0.5,
+  "risk_multiplier": 0.75,
   "blocks": [],
   "lessons": [
    {
@@ -637,6 +629,15 @@
      "Late entry: breakouts after 10:30am tend to have less follow-through.",
      "The S&P 500 was down at the open: breakouts struggle when the market is weak."
     ]
+   },
+   {
+    "trade_id": 47,
+    "date": "2026-12-22",
+    "sym": "CAG",
+    "net": -32.04,
+    "notes": [
+     "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
+    ]
    }
   ],
   "changes": [
@@ -659,6 +660,10 @@
    {
     "date": "2026-11-17",
     "text": "Cut risk per trade to 0.50% of equity after a losing day (-27.20)."
+   },
+   {
+    "date": "2026-12-22",
+    "text": "Raised risk per trade to 0.75% of equity after a winning day (+2.96)."
    }
   ],
   "buckets": [
@@ -681,10 +686,10 @@
    {
     "feature": "Entry time",
     "label": "before 10:00",
-    "n": 36,
-    "win_rate": 31,
-    "avg_r": -0.37,
-    "net": -431.49
+    "n": 38,
+    "win_rate": 32,
+    "avg_r": -0.35,
+    "net": -428.53
    },
    {
     "feature": "Market at open",
@@ -697,18 +702,18 @@
    {
     "feature": "Market at open",
     "label": "market up",
-    "n": 22,
-    "win_rate": 14,
-    "avg_r": -0.57,
-    "net": -426.63
+    "n": 24,
+    "win_rate": 17,
+    "avg_r": -0.53,
+    "net": -423.67
    },
    {
     "feature": "Opening gap",
     "label": "gap 0\u20132%",
-    "n": 15,
-    "win_rate": 27,
-    "avg_r": -0.45,
-    "net": -248.3
+    "n": 16,
+    "win_rate": 25,
+    "avg_r": -0.49,
+    "net": -280.34
    },
    {
     "feature": "Opening gap",
@@ -721,10 +726,10 @@
    {
     "feature": "Opening gap",
     "label": "gap over 5%",
-    "n": 10,
-    "win_rate": 30,
-    "avg_r": 0.13,
-    "net": 5.01
+    "n": 11,
+    "win_rate": 36,
+    "avg_r": 0.19,
+    "net": 40.01
    },
    {
     "feature": "Opening gap",
@@ -737,26 +742,26 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 46,
-    "win_rate": 26,
+    "n": 48,
+    "win_rate": 27,
     "avg_r": -0.32,
-    "net": -584.27
+    "net": -581.31
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 21,
-    "win_rate": 19,
-    "avg_r": -0.45,
-    "net": -290.81
+    "n": 22,
+    "win_rate": 18,
+    "avg_r": -0.48,
+    "net": -322.85
    },
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 16,
-    "win_rate": 38,
-    "avg_r": -0.2,
-    "net": -149.97
+    "n": 17,
+    "win_rate": 41,
+    "avg_r": -0.14,
+    "net": -114.97
    },
    {
     "feature": "Relative volume",
@@ -769,34 +774,34 @@
    {
     "feature": "Share price",
     "label": "$5\u2013$20",
-    "n": 3,
-    "win_rate": 67,
-    "avg_r": 0.14,
-    "net": 11.23
+    "n": 4,
+    "win_rate": 50,
+    "avg_r": -0.16,
+    "net": -20.81
    },
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 43,
-    "win_rate": 23,
-    "avg_r": -0.36,
-    "net": -595.5
+    "n": 44,
+    "win_rate": 25,
+    "avg_r": -0.33,
+    "net": -560.5
    },
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 31,
-    "win_rate": 23,
-    "avg_r": -0.35,
-    "net": -381.34
+    "n": 32,
+    "win_rate": 22,
+    "avg_r": -0.37,
+    "net": -413.38
    },
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 15,
-    "win_rate": 33,
-    "avg_r": -0.28,
-    "net": -202.93
+    "n": 16,
+    "win_rate": 38,
+    "avg_r": -0.21,
+    "net": -167.93
    }
   ]
  }
