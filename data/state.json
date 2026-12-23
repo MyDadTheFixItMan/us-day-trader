@@ -231,7 +231,7 @@
  ],
  "day": {
   "date": "2026-12-23",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9418.69,
   "universe_size": 501,
   "watchlist": [],
@@ -239,14 +239,16 @@
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
+  "market_change_pct": -0.18,
   "last_ts": null,
   "log": [
-   "14:32 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "14:32 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "No stock met the in-play rules today. No trades."
+  ],
+  "tracks": {}
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-23T14:32:54.641287-05:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-23T14:40:05.823511-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
