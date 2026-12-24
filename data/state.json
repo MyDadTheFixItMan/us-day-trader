@@ -299,7 +299,7 @@
   }
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-24T16:10:06.369734-05:00",
+ "last_run": "2026-12-24T16:15:06.145830-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
