@@ -1,8 +1,29 @@
 {
  "start_capital": 10000,
- "cash": 9418.69,
+ "cash": 7295.05,
  "created": "2026-11-10T15:25:56.794810-05:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "GNRC",
+   "qty": 9,
+   "entry": 235.96,
+   "entry_time": "2026-12-24T09:45:00-05:00",
+   "stop": 230.69,
+   "initial_stop": 230.69,
+   "risk_ps": 5.27,
+   "high": 241.89999389648438,
+   "last": 240.46499633789062,
+   "fees": 0.0,
+   "rvol": 3.39,
+   "atr": 10.5393,
+   "stop_note": "initial",
+   "gap_pct": 1.63,
+   "stop_pct": 2.23,
+   "market_pct": -0.16,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-10",
@@ -239,22 +260,46 @@
  ],
  "day": {
   "date": "2026-12-24",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9418.69,
   "universe_size": 501,
-  "watchlist": [],
-  "entered": [],
+  "watchlist": [
+   {
+    "sym": "GNRC",
+    "rvol": 3.39,
+    "or_high": 235.8300018310547,
+    "or_low": 228.72000122070312,
+    "or_open": 228.77999877929688,
+    "or_close": 234.1199951171875,
+    "atr": 10.5393,
+    "gap_pct": 1.63,
+    "news": null
+   }
+  ],
+  "entered": [
+   "GNRC"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.16,
+  "last_ts": "2026-12-24T12:45:00-05:00",
   "log": [
-   "14:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "14:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: GNRC (3.39x)",
+   "09:45 BUY 9 GNRC @ $235.960, stop $230.690 (breakout above $235.830)"
+  ],
+  "tracks": {
+   "GNRC": {
+    "pv": 221650602.05102542,
+    "v": 928871.0,
+    "low": 228.72000122070312,
+    "vwap": 238.62366469727812
+   }
+  }
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-24T14:29:03.800294-05:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-24T14:35:05.615979-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
