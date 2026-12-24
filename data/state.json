@@ -238,8 +238,8 @@
   }
  ],
  "day": {
-  "date": "2026-12-23",
-  "phase": "closed",
+  "date": "2026-12-24",
+  "phase": "waiting_open",
   "start_equity": 9418.69,
   "universe_size": 501,
   "watchlist": [],
@@ -247,20 +247,14 @@
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.18,
+  "market_change_pct": null,
   "last_ts": null,
   "log": [
-   "14:32 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "No stock met the in-play rules today. No trades.",
-   "16:30 Day closed. Equity $9,418.69 (+0.00).",
-   "16:30 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {},
-  "end_equity": 9418.69,
-  "reviewed": true
+   "14:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,418.69",
- "last_run": "2026-12-23T16:30:05.789429-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-24T14:29:03.800294-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
