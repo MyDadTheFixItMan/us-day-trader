@@ -1102,5 +1102,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "End of day exit"
+ },
+ {
+  "id": 49,
+  "date": "2026-12-24",
+  "sym": "GNRC",
+  "qty": 9,
+  "entry_time": "2026-12-24T09:45:00-05:00",
+  "entry_price": 235.96,
+  "exit_time": "2026-12-24T16:30:06.180041-05:00",
+  "exit_price": 240.34,
+  "initial_stop": 230.69,
+  "fees": 0.0,
+  "gross": 39.42,
+  "net": 39.42,
+  "pct": 1.86,
+  "r": 0.83,
+  "rvol": 3.39,
+  "gap_pct": 1.63,
+  "stop_pct": 2.23,
+  "market_pct": -0.16,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "End of day exit"
  }
 ]
