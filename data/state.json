@@ -290,8 +290,8 @@
   "end_equity": 9458.11,
   "reviewed": true
  },
- "status": "Day finished. Equity $9,458.11",
- "last_run": "2026-12-24T16:30:06.180041-05:00",
+ "status": "Market closed today",
+ "last_run": "2026-12-25T14:16:18.065825-05:00",
  "learning": {
   "risk_multiplier": 1.0,
   "blocks": [],
