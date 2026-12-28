@@ -246,52 +246,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "phase": "closed",
-  "start_equity": 9418.69,
+  "date": "2026-12-28",
+  "phase": "waiting_open",
+  "start_equity": 9458.11,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "GNRC",
-    "rvol": 3.39,
-    "or_high": 235.8300018310547,
-    "or_low": 228.72000122070312,
-    "or_open": 228.77999877929688,
-    "or_close": 234.1199951171875,
-    "atr": 10.5393,
-    "gap_pct": 1.63,
-    "news": null
-   }
-  ],
-  "entered": [
-   "GNRC"
-  ],
-  "realized": 39.42,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.16,
-  "last_ts": "2026-12-24T12:45:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "14:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: GNRC (3.39x)",
-   "09:45 BUY 9 GNRC @ $235.960, stop $230.690 (breakout above $235.830)",
-   "16:30 SELL 9 GNRC @ $240.340 (End of day exit) net $+39.42",
-   "16:30 Day closed. Equity $9,458.11 (+39.42).",
-   "16:30 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "GNRC": {
-    "pv": 221650602.05102542,
-    "v": 928871.0,
-    "low": 228.72000122070312,
-    "vwap": 238.62366469727812
-   }
-  },
-  "end_equity": 9458.11,
-  "reviewed": true
+   "18:19 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Market closed today",
- "last_run": "2026-12-25T14:16:18.065825-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-28T18:19:10.432400-05:00",
  "learning": {
   "risk_multiplier": 1.0,
   "blocks": [],
