@@ -259,11 +259,19 @@
    "pnl": 0.0,
    "trades": 0,
    "market_change_pct": 0.32
+  },
+  {
+   "date": "2026-12-30",
+   "start_equity": 9458.11,
+   "end_equity": 9413.07,
+   "pnl": -45.04,
+   "trades": 1,
+   "market_change_pct": 1.22
   }
  ],
  "day": {
   "date": "2026-12-30",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9458.11,
   "universe_size": 501,
   "watchlist": [
@@ -319,44 +327,48 @@
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 1.22,
-  "last_ts": "2026-12-30T15:45:00-05:00",
+  "last_ts": "2026-12-30T15:50:00-05:00",
   "log": [
    "15:11 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: OKTA (4.3x), ABT (3.47x), GKOS (3.42x), NRG (3.32x)",
    "10:55 BUY 8 OKTA @ $263.450, stop $257.950 (breakout above $263.300)",
-   "14:10 SELL 8 OKTA @ $257.820 (Stop loss) net $-45.04"
+   "14:10 SELL 8 OKTA @ $257.820 (Stop loss) net $-45.04",
+   "15:50 Day closed. Equity $9,413.07 (-45.04).",
+   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "OKTA": {
-    "pv": 1283443960.172185,
-    "v": 4955365.0,
+    "pv": 1311566539.8080187,
+    "v": 5065959.0,
     "low": 247.99000549316406,
-    "vwap": 259.0008930063043
+    "vwap": 258.89797762043054
    },
    "ABT": {
-    "pv": 806885925.6356964,
-    "v": 7232869.0,
+    "pv": 837683293.4325943,
+    "v": 7509124.0,
     "low": 109.43000030517578,
-    "vwap": 111.55821094446705
+    "vwap": 111.55539493456152
    },
    "NRG": {
-    "pv": 247327217.4258627,
-    "v": 2275601.0,
+    "pv": 253826932.4258627,
+    "v": 2336346.0,
     "low": 106.20999908447266,
-    "vwap": 108.68654804856506
+    "vwap": 108.64269779641486
    },
    "GKOS": {
-    "pv": 131758048.81914261,
-    "v": 480056.0,
+    "pv": 134608947.6941426,
+    "v": 490475.0,
     "low": 271.2149963378906,
-    "vwap": 274.4639142498846
+    "vwap": 274.44609346886716
    }
-  }
+  },
+  "end_equity": 9413.07,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-30T15:50:05.620798-05:00",
+ "status": "Day finished. Equity $9,413.07",
+ "last_run": "2026-12-30T15:55:05.930896-05:00",
  "learning": {
-  "risk_multiplier": 1.0,
+  "risk_multiplier": 0.75,
   "blocks": [],
   "lessons": [
    {
@@ -663,6 +675,15 @@
     "notes": [
      "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
     ]
+   },
+   {
+    "trade_id": 50,
+    "date": "2026-12-30",
+    "sym": "OKTA",
+    "net": -45.04,
+    "notes": [
+     "Late entry: breakouts after 10:30am tend to have less follow-through."
+    ]
    }
   ],
   "changes": [
@@ -693,6 +714,10 @@
    {
     "date": "2026-12-24",
     "text": "Raised risk per trade to 1.00% of equity after a winning day (+39.42)."
+   },
+   {
+    "date": "2026-12-30",
+    "text": "Cut risk per trade to 0.75% of equity after a losing day (-45.04)."
    }
   ],
   "buckets": [
@@ -707,10 +732,10 @@
    {
     "feature": "Entry time",
     "label": "after 10:30",
-    "n": 5,
+    "n": 6,
     "win_rate": 0,
-    "avg_r": -0.56,
-    "net": -104.62
+    "avg_r": -0.64,
+    "net": -149.66
    },
    {
     "feature": "Entry time",
@@ -731,10 +756,10 @@
    {
     "feature": "Market at open",
     "label": "market up",
-    "n": 24,
-    "win_rate": 17,
-    "avg_r": -0.53,
-    "net": -423.67
+    "n": 25,
+    "win_rate": 16,
+    "avg_r": -0.55,
+    "net": -468.71
    },
    {
     "feature": "Opening gap",
@@ -747,10 +772,10 @@
    {
     "feature": "Opening gap",
     "label": "gap 2\u20135%",
-    "n": 12,
-    "win_rate": 25,
-    "avg_r": -0.5,
-    "net": -263.76
+    "n": 13,
+    "win_rate": 23,
+    "avg_r": -0.54,
+    "net": -308.8
    },
    {
     "feature": "Opening gap",
@@ -771,18 +796,18 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 49,
-    "win_rate": 29,
-    "avg_r": -0.29,
-    "net": -541.89
+    "n": 50,
+    "win_rate": 28,
+    "avg_r": -0.31,
+    "net": -586.93
    },
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 23,
-    "win_rate": 22,
-    "avg_r": -0.43,
-    "net": -283.43
+    "n": 24,
+    "win_rate": 21,
+    "avg_r": -0.45,
+    "net": -328.47
    },
    {
     "feature": "Relative volume",
@@ -811,10 +836,10 @@
    {
     "feature": "Share price",
     "label": "over $20",
-    "n": 45,
-    "win_rate": 27,
-    "avg_r": -0.31,
-    "net": -521.08
+    "n": 46,
+    "win_rate": 26,
+    "avg_r": -0.32,
+    "net": -566.12
    },
    {
     "feature": "Stop distance",
@@ -827,10 +852,10 @@
    {
     "feature": "Stop distance",
     "label": "stop over 2%",
-    "n": 17,
-    "win_rate": 41,
-    "avg_r": -0.15,
-    "net": -128.51
+    "n": 18,
+    "win_rate": 39,
+    "avg_r": -0.2,
+    "net": -173.55
    }
   ]
  }
