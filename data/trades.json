@@ -1125,5 +1125,28 @@
   "news_cat": null,
   "news_headline": null,
   "reason": "End of day exit"
+ },
+ {
+  "id": 50,
+  "date": "2026-12-30",
+  "sym": "OKTA",
+  "qty": 8,
+  "entry_time": "2026-12-30T10:55:00-05:00",
+  "entry_price": 263.45,
+  "exit_time": "2026-12-30T14:10:00-05:00",
+  "exit_price": 257.82,
+  "initial_stop": 257.95,
+  "fees": 0.0,
+  "gross": -45.04,
+  "net": -45.04,
+  "pct": -2.14,
+  "r": -1.02,
+  "rvol": 4.3,
+  "gap_pct": 2.27,
+  "stop_pct": 2.09,
+  "market_pct": 1.22,
+  "news_cat": null,
+  "news_headline": null,
+  "reason": "Stop loss"
  }
 ]

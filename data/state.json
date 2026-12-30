@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 9458.11,
+ "cash": 9413.07,
  "created": "2026-11-10T15:25:56.794810-05:00",
  "positions": [],
  "daily": [
@@ -263,22 +263,98 @@
  ],
  "day": {
   "date": "2026-12-30",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9458.11,
   "universe_size": 501,
-  "watchlist": [],
-  "entered": [],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "watchlist": [
+   {
+    "sym": "OKTA",
+    "rvol": 4.3,
+    "or_high": 263.2998962402344,
+    "or_low": 247.99000549316406,
+    "or_open": 248.0,
+    "or_close": 260.29998779296875,
+    "atr": 10.9896,
+    "gap_pct": 2.27,
+    "news": null
+   },
+   {
+    "sym": "ABT",
+    "rvol": 3.47,
+    "or_high": 113.33999633789062,
+    "or_low": 109.43000030517578,
+    "or_open": 110.5199966430664,
+    "or_close": 112.66000366210938,
+    "atr": 2.0707,
+    "gap_pct": 3.31,
+    "news": null
+   },
+   {
+    "sym": "GKOS",
+    "rvol": 3.42,
+    "or_high": 278.2900085449219,
+    "or_low": 276.17999267578125,
+    "or_open": 276.3500061035156,
+    "or_close": 277.2200012207031,
+    "atr": 9.8917,
+    "gap_pct": 0.14,
+    "news": null
+   },
+   {
+    "sym": "NRG",
+    "rvol": 3.32,
+    "or_high": 112.37999725341797,
+    "or_low": 110.5199966430664,
+    "or_open": 110.6500015258789,
+    "or_close": 111.9800033569336,
+    "atr": 3.6486,
+    "gap_pct": 2.83,
+    "news": null
+   }
+  ],
+  "entered": [
+   "OKTA"
+  ],
+  "realized": -45.04,
+  "losses_in_row": 1,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 1.22,
+  "last_ts": "2026-12-30T15:10:00-05:00",
   "log": [
-   "15:11 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "15:11 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: OKTA (4.3x), ABT (3.47x), GKOS (3.42x), NRG (3.32x)",
+   "10:55 BUY 8 OKTA @ $263.450, stop $257.950 (breakout above $263.300)",
+   "14:10 SELL 8 OKTA @ $257.820 (Stop loss) net $-45.04"
+  ],
+  "tracks": {
+   "OKTA": {
+    "pv": 1195646858.2212117,
+    "v": 4610418.0,
+    "low": 247.99000549316406,
+    "vwap": 259.3358906331729
+   },
+   "ABT": {
+    "pv": 726258686.25545,
+    "v": 6507258.0,
+    "low": 109.43000030517578,
+    "vwap": 111.60748294526665
+   },
+   "NRG": {
+    "pv": 225265231.55759183,
+    "v": 2068816.0,
+    "low": 106.26000213623047,
+    "vwap": 108.88606408573398
+   },
+   "GKOS": {
+    "pv": 123732391.58507279,
+    "v": 450626.0,
+    "low": 271.2149963378906,
+    "vwap": 274.5789004297861
+   }
+  }
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-30T15:11:27.719057-05:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-30T15:15:05.360343-05:00",
  "learning": {
   "risk_multiplier": 1.0,
   "blocks": [],
