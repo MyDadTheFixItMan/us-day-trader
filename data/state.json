@@ -303,28 +303,28 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.31,
-  "last_ts": "2026-12-31T15:30:00-05:00",
+  "last_ts": "2026-12-31T15:35:00-05:00",
   "log": [
    "15:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
    "Stocks in play: FCX (13.39x), CHRW (4.14x)"
   ],
   "tracks": {
    "FCX": {
-    "pv": 1916017987.8657796,
-    "v": 33822959.0,
+    "pv": 1938542879.6033373,
+    "v": 34220130.0,
     "low": 55.5,
-    "vwap": 56.64844367595927
+    "vwap": 56.649196820799254
    },
    "CHRW": {
-    "pv": 180335342.3993175,
-    "v": 1199408.0,
+    "pv": 183144548.7873434,
+    "v": 1218019.0,
     "low": 146.6300048828125,
-    "vwap": 150.35362645514914
+    "vwap": 150.36263702564855
    }
   }
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-31T15:35:06.456117-05:00",
+ "last_run": "2026-12-31T15:40:05.905927-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
