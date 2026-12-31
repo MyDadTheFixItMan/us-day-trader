@@ -271,22 +271,60 @@
  ],
  "day": {
   "date": "2026-12-31",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9413.07,
   "universe_size": 501,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "FCX",
+    "rvol": 13.39,
+    "or_high": 57.5,
+    "or_low": 55.5,
+    "or_open": 55.79999923706055,
+    "or_close": 56.95500183105469,
+    "atr": 1.5957,
+    "gap_pct": 11.53,
+    "news": null
+   },
+   {
+    "sym": "CHRW",
+    "rvol": 4.14,
+    "or_high": 153.0,
+    "or_low": 146.6300048828125,
+    "or_open": 146.6300048828125,
+    "or_close": 149.35000610351562,
+    "atr": 4.4964,
+    "gap_pct": 0.83,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.31,
+  "last_ts": "2026-12-31T15:30:00-05:00",
   "log": [
-   "15:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
-  ]
+   "15:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
+   "Stocks in play: FCX (13.39x), CHRW (4.14x)"
+  ],
+  "tracks": {
+   "FCX": {
+    "pv": 1916017987.8657796,
+    "v": 33822959.0,
+    "low": 55.5,
+    "vwap": 56.64844367595927
+   },
+   "CHRW": {
+    "pv": 180335342.3993175,
+    "v": 1199408.0,
+    "low": 146.6300048828125,
+    "vwap": 150.35362645514914
+   }
+  }
  },
- "status": "Morning scan done. Waiting for the 9:30 open.",
- "last_run": "2026-12-31T15:29:49.978609-05:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-31T15:35:06.456117-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
