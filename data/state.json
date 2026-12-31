@@ -270,103 +270,23 @@
   }
  ],
  "day": {
-  "date": "2026-12-30",
-  "phase": "closed",
-  "start_equity": 9458.11,
+  "date": "2026-12-31",
+  "phase": "waiting_open",
+  "start_equity": 9413.07,
   "universe_size": 501,
-  "watchlist": [
-   {
-    "sym": "OKTA",
-    "rvol": 4.3,
-    "or_high": 263.2998962402344,
-    "or_low": 247.99000549316406,
-    "or_open": 248.0,
-    "or_close": 260.29998779296875,
-    "atr": 10.9896,
-    "gap_pct": 2.27,
-    "news": null
-   },
-   {
-    "sym": "ABT",
-    "rvol": 3.47,
-    "or_high": 113.33999633789062,
-    "or_low": 109.43000030517578,
-    "or_open": 110.5199966430664,
-    "or_close": 112.66000366210938,
-    "atr": 2.0707,
-    "gap_pct": 3.31,
-    "news": null
-   },
-   {
-    "sym": "GKOS",
-    "rvol": 3.42,
-    "or_high": 278.2900085449219,
-    "or_low": 276.17999267578125,
-    "or_open": 276.3500061035156,
-    "or_close": 277.2200012207031,
-    "atr": 9.8917,
-    "gap_pct": 0.14,
-    "news": null
-   },
-   {
-    "sym": "NRG",
-    "rvol": 3.32,
-    "or_high": 112.37999725341797,
-    "or_low": 110.5199966430664,
-    "or_open": 110.6500015258789,
-    "or_close": 111.9800033569336,
-    "atr": 3.6486,
-    "gap_pct": 2.83,
-    "news": null
-   }
-  ],
-  "entered": [
-   "OKTA"
-  ],
-  "realized": -45.04,
-  "losses_in_row": 1,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 1.22,
-  "last_ts": "2026-12-30T15:50:00-05:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "15:11 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: OKTA (4.3x), ABT (3.47x), GKOS (3.42x), NRG (3.32x)",
-   "10:55 BUY 8 OKTA @ $263.450, stop $257.950 (breakout above $263.300)",
-   "14:10 SELL 8 OKTA @ $257.820 (Stop loss) net $-45.04",
-   "15:50 Day closed. Equity $9,413.07 (-45.04).",
-   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
-  ],
-  "tracks": {
-   "OKTA": {
-    "pv": 1311566539.8080187,
-    "v": 5065959.0,
-    "low": 247.99000549316406,
-    "vwap": 258.89797762043054
-   },
-   "ABT": {
-    "pv": 837683293.4325943,
-    "v": 7509124.0,
-    "low": 109.43000030517578,
-    "vwap": 111.55539493456152
-   },
-   "NRG": {
-    "pv": 253826932.4258627,
-    "v": 2336346.0,
-    "low": 106.20999908447266,
-    "vwap": 108.64269779641486
-   },
-   "GKOS": {
-    "pv": 134608947.6941426,
-    "v": 490475.0,
-    "low": 271.2149963378906,
-    "vwap": 274.44609346886716
-   }
-  },
-  "end_equity": 9413.07,
-  "reviewed": true
+   "15:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters."
+  ]
  },
- "status": "Day finished. Equity $9,413.07",
- "last_run": "2026-12-30T15:55:05.930896-05:00",
+ "status": "Morning scan done. Waiting for the 9:30 open.",
+ "last_run": "2026-12-31T15:29:49.978609-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
