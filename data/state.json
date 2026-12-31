@@ -267,11 +267,19 @@
    "pnl": -45.04,
    "trades": 1,
    "market_change_pct": 1.22
+  },
+  {
+   "date": "2026-12-31",
+   "start_equity": 9413.07,
+   "end_equity": 9413.07,
+   "pnl": 0.0,
+   "trades": 0,
+   "market_change_pct": 0.31
   }
  ],
  "day": {
   "date": "2026-12-31",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9413.07,
   "universe_size": 501,
   "watchlist": [
@@ -303,28 +311,32 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.31,
-  "last_ts": "2026-12-31T15:45:00-05:00",
+  "last_ts": "2026-12-31T15:50:00-05:00",
   "log": [
    "15:29 Scanned 1502 US shares; 500 pass the liquidity and volatility filters.",
-   "Stocks in play: FCX (13.39x), CHRW (4.14x)"
+   "Stocks in play: FCX (13.39x), CHRW (4.14x)",
+   "15:50 Day closed. Equity $9,413.07 (+0.00).",
+   "15:55 Daily review done. See 'Learning from losses' on the dashboard."
   ],
   "tracks": {
    "FCX": {
-    "pv": 1995071451.8376563,
-    "v": 35218722.0,
+    "pv": 2040324967.4819167,
+    "v": 36021635.0,
     "low": 55.5,
-    "vwap": 56.648036570936796
+    "vwap": 56.64165348080165
    },
    "CHRW": {
-    "pv": 199680352.8692119,
-    "v": 1327547.0,
+    "pv": 221820929.01427722,
+    "v": 1474540.0,
     "low": 146.6300048828125,
-    "vwap": 150.4130195535163
+    "vwap": 150.43398552380893
    }
-  }
+  },
+  "end_equity": 9413.07,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-31T15:50:06.429891-05:00",
+ "status": "Day finished. Equity $9,413.07",
+ "last_run": "2026-12-31T15:55:06.382546-05:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
